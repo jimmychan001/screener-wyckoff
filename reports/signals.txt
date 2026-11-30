@@ -1,6 +1,12 @@
+⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
+
+- **AEE** (): Atardecer 🌆 el 2026-11-30 en resistencia 114.05 (3 toques) · cierre 113.99 · extremo 115.65 · RVOL 1.38 ✅ · sobre MA150 ↑
+- **JKHY** (): Atardecer 🌆 el 2026-11-30 en resistencia 181.04 (3 toques) · cierre 177.83 · extremo 183.64 · RVOL 1.23 ✅ · sobre MA150 ↑
+- **ABT** (Abbott Laboratories): Atardecer 🌆 el 2026-11-30 en resistencia 109.2 (2 toques) · cierre 106.23 · extremo 109.37 · RVOL 1.0 · sobre MA150 ↑
+- **UDR** (UDR, Inc.): Atardecer 🌆 el 2026-11-30 en resistencia 36.96 (2 toques) · cierre 36.23 · extremo 36.96 · RVOL 1.33 ✅ · bajo MA150 ↑
+
 Señales nuevas con fundamentales aptos:
 
 - **BRO** (Brown & Brown, Inc.): CHoCH (sin volumen) el 2026-11-27 a 78.38 · fund. 5/7
-- **TSN** (Tyson Foods, Inc.): CHoCH + SOS el 2026-11-20 a 65.12 · fund. 5/6
 
 Reporte completo: reports/latest.md
