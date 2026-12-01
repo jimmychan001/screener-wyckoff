@@ -1,6 +1,7 @@
 ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,dias_rango,fecha_climax,climax_vol_x,caida_previa_pct,vol_pendiente_20s_pct,vol_final_inicial,secado_x,minimo_mas_alto,fecha_ruptura,fund_score,fund_disp,falta
-CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Acumulando,6,687.07,574.55,722.96,25.8,76.0,58,2026-09-09,7.0,35.8,-25.7,0.64,0.75,True,,7,7,secado
-COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,60.82,51.01,65.53,28.5,68.0,57,2026-09-10,8.6,34.7,-37.5,0.53,1.44,True,,5,7,secado
-EIX,Edison International,Utilities,Acumulando,6,62.79,50.27,63.68,26.7,93.0,64,2026-08-31,8.2,35.7,-24.9,0.58,0.75,True,,3,7,secado
-NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,36.27,31.97,41.1,28.6,47.0,41,2026-10-02,4.7,31.6,-12.7,0.94,1.04,True,,5,7,vol. final/inicial · secado
-NOC,Northrop Grumman Corporation,Industrials,Acumulando,5,558.59,470.06,575.55,22.4,84.0,41,2026-10-02,3.5,30.6,-11.0,0.91,0.7,True,,7,7,vol. final/inicial · secado
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Acumulando,6,691.55,574.55,722.96,25.8,79.0,59,2026-09-09,7.0,35.8,-25.0,0.65,0.76,True,,7,7,secado
+COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,58.7,51.01,65.53,28.5,53.0,58,2026-09-10,8.6,34.7,-37.0,0.53,1.58,True,,5,7,secado
+EIX,Edison International,Utilities,Acumulando,6,62.52,50.27,63.68,26.7,91.0,65,2026-08-31,8.2,35.7,-24.5,0.58,0.74,True,,3,7,secado
+MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,271.82,229.2,283.53,23.7,78.0,49,2026-09-23,3.6,24.3,-5.8,0.97,0.79,True,,4,5,vol. final/inicial · secado
+NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,35.36,31.97,41.1,28.6,37.0,42,2026-10-02,4.7,31.6,-9.5,0.95,0.94,True,,5,7,vol. final/inicial · secado
+NOC,Northrop Grumman Corporation,Industrials,Acumulando,5,554.95,467.99,573.02,22.4,83.0,42,2026-10-02,3.5,30.6,-12.4,0.9,0.72,True,,7,7,vol. final/inicial · secado

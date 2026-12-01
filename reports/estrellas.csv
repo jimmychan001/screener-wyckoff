@@ -1,5 +1,5 @@
 ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
-ABT,Abbott Laboratories,Atardecer 🌆,2026-11-30,0,106.23,109.2,Resistencia,2,0.06,109.37,1.0,sobre MA150 ↑
-AEE,,Atardecer 🌆,2026-11-30,0,113.99,114.05,Resistencia,3,0.83,115.65,1.38,sobre MA150 ↑
-JKHY,,Atardecer 🌆,2026-11-30,0,177.83,181.04,Resistencia,3,0.52,183.64,1.23,sobre MA150 ↑
-UDR,"UDR, Inc.",Atardecer 🌆,2026-11-30,0,36.23,36.96,Resistencia,2,0.01,36.96,1.33,bajo MA150 ↑
+ABT,Abbott Laboratories,Atardecer 🌆,2026-11-30,1,104.85,109.2,Resistencia,2,0.06,109.37,1.0,sobre MA150 ↑
+AEE,,Atardecer 🌆,2026-11-30,1,113.9,114.05,Resistencia,3,0.83,115.65,1.38,sobre MA150 ↑
+JKHY,,Atardecer 🌆,2026-11-30,1,175.96,181.04,Resistencia,3,0.52,183.64,1.29,sobre MA150 ↑
+UDR,"UDR, Inc.",Atardecer 🌆,2026-11-30,1,36.24,36.96,Resistencia,2,0.01,36.96,1.38,bajo MA150 ↑
