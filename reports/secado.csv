@@ -1,7 +1,7 @@
 ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,dias_rango,fecha_climax,climax_vol_x,caida_previa_pct,vol_pendiente_20s_pct,vol_final_inicial,secado_x,minimo_mas_alto,fecha_ruptura,fund_score,fund_disp,falta
-CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Acumulando,6,691.55,574.55,722.96,25.8,79.0,59,2026-09-09,7.0,35.8,-25.0,0.65,0.76,True,,7,7,secado
-COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,58.7,51.01,65.53,28.5,53.0,58,2026-09-10,8.6,34.7,-37.0,0.53,1.58,True,,5,7,secado
-EIX,Edison International,Utilities,Acumulando,6,62.52,50.27,63.68,26.7,91.0,65,2026-08-31,8.2,35.7,-24.5,0.58,0.74,True,,3,7,secado
-MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,271.82,229.2,283.53,23.7,78.0,49,2026-09-23,3.6,24.3,-5.8,0.97,0.79,True,,4,5,vol. final/inicial · secado
-NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,35.36,31.97,41.1,28.6,37.0,42,2026-10-02,4.7,31.6,-9.5,0.95,0.94,True,,5,7,vol. final/inicial · secado
-NOC,Northrop Grumman Corporation,Industrials,Acumulando,5,554.95,467.99,573.02,22.4,83.0,42,2026-10-02,3.5,30.6,-12.4,0.9,0.72,True,,7,7,vol. final/inicial · secado
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,Acumulando,6,701.86,574.55,722.96,25.8,86.0,60,2026-09-09,7.0,35.8,-25.3,0.64,0.77,True,,7,7,secado
+COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,59.54,51.01,65.53,28.5,59.0,59,2026-09-10,8.6,34.7,-36.4,0.53,1.79,True,,5,7,secado
+EIX,Edison International,Utilities,Acumulando,6,63.53,50.27,63.68,26.7,99.0,66,2026-08-31,8.2,35.7,-24.8,0.58,0.83,True,,3,7,secado
+MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,278.6,227.61,281.56,23.7,95.0,50,2026-09-23,3.6,24.3,-5.6,0.98,0.75,True,,4,5,vol. final/inicial · secado
+NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,35.46,31.61,40.64,28.6,43.0,43,2026-10-02,4.7,31.6,-6.8,0.98,0.82,True,,5,7,vol. final/inicial · secado
+NOC,Northrop Grumman Corporation,Industrials,Acumulando,5,565.61,467.99,573.02,22.4,93.0,43,2026-10-02,3.5,30.6,-13.1,0.89,0.7,True,,7,7,vol. final/inicial · secado
