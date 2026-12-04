@@ -1,1 +1,2 @@
-
+ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
+PWR,,Atardecer 🌆,2026-12-04,0,654.85,686.8,Resistencia (ex-soporte),2,0.43,701.33,0.89,bajo MA150 ↓
