@@ -1,11 +1,9 @@
-📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
-
-- **A** (reacumulación, cierre W del 2026-12-04): 🟢 cerró SOBRE el nivel alcista 182 (cierre 183.92). BU/LPS esperado ~160; sobre 182 (BC) = fase E
-
 Señales nuevas con fundamentales aptos:
 
 - **BRO** (Brown & Brown, Inc.): CHoCH (sin volumen) el 2026-11-27 a 78.38 · fund. 5/7
-- **HON** (Honeywell International Inc.): CHoCH (sin volumen) el 2026-12-04 a 236.28 · fund. 5/7
-- **TKO** (TKO Group Holdings, Inc.): CHoCH (sin volumen) el 2026-12-04 a 203.78 · fund. 6/7
+- **HON** (Honeywell International Inc.): CHoCH (sin volumen) el 2026-12-04 a 237.32 · fund. 5/7
+- **NOC** (Northrop Grumman Corporation): CHoCH (sin volumen) el 2026-12-04 a 585.63 · fund. 7/7
+- **RTX** (RTX Corporation): CHoCH (sin volumen) el 2026-12-04 a 205.49 · fund. 7/7
+- **TKO** (TKO Group Holdings, Inc.): CHoCH (sin volumen) el 2026-12-04 a 203.96 · fund. 6/7
 
 Reporte completo: reports/latest.md

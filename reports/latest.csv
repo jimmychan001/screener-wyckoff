@@ -1,179 +1,178 @@
 ticker,empresa,sector,precio,fase,fase_txt,etapa,piso,techo,ancho_pct,vol_ratio,rs_mansfield,rs_mejora,fund_score,fund_disp,veredicto,ultimo_evento,fecha_evento
-A,"Agilent Technologies, Inc.",Healthcare,183.92,5,Ruptura · Fase E (Etapa 2),2,107.98,149.25,53.3,1.14,28.52,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-09-25
-ABT,Abbott Laboratories,Healthcare,106.08,1,Rango · Fase B,1,83.84,117.07,36.2,1.65,-0.26,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
-ADI,"Analog Devices, Inc.",Technology,351.77,2,Spring/Test · Fase C,1,343.94,444.56,48.1,0.78,-4.43,False,7,7,Vigilar: falta CHoCH,Shakeout,2026-11-27
-ADM,Archer-Daniels-Midland Company,Consumer Defensive,67.31,1,Rango · Fase B,1,64.21,88.09,37.2,0.91,-9.57,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-AES,The AES Corporation,Utilities,15.04,3,CHoCH/SOS · Fase D,3,12.21,17.03,6.1,6.85,1.78,True,3,7,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-07-10
-AJG,Arthur J. Gallagher & Co.,Financial Services,288.19,5,Ruptura · Fase E (Etapa 2),2,189.61,264.47,42.0,1.91,17.27,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-ALGN,"Align Technology, Inc.",Healthcare,158.6,1,Rango · Fase B,1,138.05,192.45,38.3,0.9,-8.17,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
-ALLE,Allegion plc,Industrials,191.78,5,Ruptura · Fase E (Etapa 2),2,124.05,171.99,54.6,1.29,20.4,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
-AMCR,Amcor plc,Consumer Cyclical,44.54,1,Rango · Fase B,1,34.63,48.04,34.5,1.13,4.39,True,4,7,No cumple,Rango detectado,2026-07-24
-AMT,American Tower Corporation (REI,Real Estate,182.89,1,Rango · Fase B,1,158.35,192.15,27.9,0.91,1.21,False,4,7,No cumple,Rango detectado,2026-08-28
-AMZN,"Amazon.com, Inc.",Consumer Cyclical,262.47,1,Rango · Fase B,3,196.0,273.88,27.3,1.0,5.27,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-05-01
-AOS,A.O. Smith Corporation,Industrials,65.03,3,CHoCH/SOS · Fase D,1,57.52,80.43,25.6,1.05,-0.49,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-08-07
-APO,"Apollo Global Management, Inc. ",Financial Services,122.79,2,Spring/Test · Fase C,1,109.75,143.04,30.8,1.73,-3.73,True,0,5,No cumple,Spring (vol bajo),2026-10-23
-AVY,Avery Dennison Corporation,Consumer Cyclical,185.15,3,CHoCH/SOS · Fase D,1,157.26,196.15,28.9,1.17,3.85,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
-AXP,American Express Company,Financial Services,320.43,3,CHoCH/SOS · Fase D,1,288.37,383.18,22.2,1.05,-4.96,True,5,6,CANDIDATO ✓,CHoCH (sin volumen),2026-06-26
-AZO,"AutoZone, Inc.",Consumer Cyclical,3175.13,3,CHoCH/SOS · Fase D,1,2902.2,3887.03,25.5,1.15,-6.07,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-10-23
-BALL,Ball Corporation,Consumer Cyclical,66.39,1,Rango · Fase B,1,51.64,67.13,34.3,1.56,7.4,False,4,6,No cumple,Rango detectado,2026-08-14
-BDX,"Becton, Dickinson and Company",Healthcare,215.85,5,Ruptura · Fase E (Etapa 2),2,140.0,183.77,59.9,1.69,24.99,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-BF-B,Brown Forman Inc,Consumer Defensive,29.11,4,LPS · Fase D,3,22.23,30.85,28.1,1.07,4.47,False,6,7,CANDIDATO ✓,LPS,2026-10-02
-BLK,"BlackRock, Inc.",Financial Services,1167.61,4,LPS · Fase D,1,907.59,1194.41,31.8,1.71,6.59,False,6,7,CANDIDATO ✓,LPS,2026-09-18
-BR,"Broadridge Financial Solutions,",Technology,182.14,1,Rango · Fase B,2,133.01,185.77,47.4,1.85,2.6,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-09-11
-BRO,"Brown & Brown, Inc.",Financial Services,76.61,3,CHoCH/SOS · Fase D,2,54.74,76.07,38.2,1.18,8.58,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-27
-BXP,"BXP, Inc.",Real Estate,63.67,1,Rango · Fase B,1,57.05,74.09,29.2,1.0,0.52,False,4,6,No cumple,Rango detectado,2026-11-13
-CAH,"Cardinal Health, Inc.",Healthcare,268.85,5,Ruptura · Fase E (Etapa 2),2,179.64,244.3,43.1,1.0,16.67,False,5,5,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-CBRE,CBRE Group Inc,Real Estate,136.06,2,Spring/Test · Fase C,1,125.78,174.27,28.9,0.91,-7.65,True,6,7,Vigilar: falta CHoCH,Test,2026-10-30
-CEG,Constellation Energy Corporatio,Utilities,261.14,1,Rango · Fase B,1,227.93,316.28,35.7,1.07,-10.71,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
-CHD,"Church & Dwight Company, Inc.",Consumer Defensive,112.87,5,Ruptura · Fase E (Etapa 2),2,80.51,105.08,24.4,1.63,13.01,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-CI,The Cigna Group,Healthcare,269.59,3,CHoCH/SOS · Fase D,1,253.96,299.92,21.6,1.14,-5.83,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
-CL,Colgate-Palmolive Company,Consumer Defensive,98.58,5,Ruptura · Fase E (Etapa 2),2,74.38,92.79,21.9,1.51,8.23,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-CLX,Clorox Company (The),Consumer Defensive,110.16,2,Spring/Test · Fase C,1,82.52,112.33,43.9,0.99,9.08,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-10-16
-CMCSA,Comcast Corporation,Communication Services,25.29,1,Rango · Fase B,1,20.48,26.93,31.5,1.36,-3.71,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-13
-CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,38.01,3,CHoCH/SOS · Fase D,1,29.75,41.52,43.1,1.28,6.29,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-07-31
-CMS,CMS Energy Corporation,Utilities,71.06,1,Rango · Fase B,1,61.79,77.61,25.6,1.06,-2.74,True,3,7,No cumple,Rango detectado,2026-10-09
-COF,Capital One Financial Corporati,Financial Services,182.88,4,LPS · Fase D,1,172.91,239.56,30.9,0.96,-12.19,False,4,5,"Técnico sí, fundamental débil",LPS,2026-10-02
-COP,ConocoPhillips,Energy,140.68,5,Ruptura · Fase E (Etapa 2),2,101.34,140.69,51.2,1.07,15.66,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-COR,"Cencora, Inc.",Healthcare,348.89,5,Ruptura · Fase E (Etapa 2),2,243.32,338.07,35.5,2.03,5.44,True,5,6,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
-CPRT,"Copart, Inc.",Industrials,29.66,1,Rango · Fase B,1,25.72,35.66,34.6,1.27,-13.1,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
-CPT,Camden Property Trust,Real Estate,98.5,1,Rango · Fase B,3,93.6,118.52,24.9,0.59,-7.42,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-07-17
-CSCO,"Cisco Systems, Inc.",Technology,101.44,1,Rango · Fase B,1,89.99,125.48,39.4,0.52,2.1,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-12-04
-CSGP,"CoStar Group, Inc.",Real Estate,32.55,1,Rango · Fase B,1,25.89,35.63,37.6,0.75,-19.87,True,5,6,Vigilar: falta CHoCH,Rango detectado,2026-12-04
-CTAS,Cintas Corporation,Industrials,223.65,5,Ruptura · Fase E (Etapa 2),2,159.94,207.5,39.5,1.08,13.12,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
-CVX,Chevron Corporation,Energy,215.67,5,Ruptura · Fase E (Etapa 2),2,162.01,215.99,44.8,1.24,11.93,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-DD,"DuPont de Nemours, Inc.",Basic Materials,156.81,3,CHoCH/SOS · Fase D,1,122.33,153.05,29.9,1.34,11.48,True,4,6,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-11-13
-DE,Deere & Company,Industrials,645.51,1,Rango · Fase B,3,512.6,704.2,29.9,1.58,6.15,False,4,7,No cumple,Rango detectado,2026-09-18
-DG,Dollar General Corporation,Consumer Defensive,133.32,1,Rango · Fase B,1,98.57,133.5,41.2,1.02,1.99,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-11
-DHI,"D.R. Horton, Inc.",Consumer Cyclical,147.73,2,Spring/Test · Fase C,1,130.52,169.71,30.6,0.68,-2.4,False,5,7,Vigilar: falta CHoCH,Spring,2026-10-16
-DHR,Danaher Corporation,Healthcare,228.68,5,Ruptura · Fase E (Etapa 2),2,160.31,219.54,44.1,1.44,8.11,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-DIS,Walt Disney Company (The),Communication Services,131.35,5,Ruptura · Fase E (Etapa 2),2,87.96,122.91,42.3,1.93,20.68,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
-DLR,"Digital Realty Trust, Inc.",Real Estate,171.26,2,Spring/Test · Fase C,1,162.19,206.06,28.3,1.05,-5.97,False,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
-DOV,Dover Corporation,Industrials,212.16,2,Spring/Test · Fase C,1,187.24,232.44,26.6,0.99,-0.22,True,7,7,Vigilar: falta CHoCH,Test (vol bajo),2026-10-09
-DPZ,Domino's Pizza Inc,Consumer Cyclical,351.25,1,Rango · Fase B,1,280.27,377.45,32.0,1.27,-2.22,True,4,5,No cumple,Rango detectado,2026-09-18
-DRI,"Darden Restaurants, Inc.",Consumer Cyclical,244.79,5,Ruptura · Fase E (Etapa 2),2,163.8,217.94,29.6,1.31,16.6,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-DTE,DTE Energy Company,Utilities,139.31,2,Spring/Test · Fase C,1,120.24,154.34,29.0,1.24,-1.68,True,4,7,No cumple,Shakeout,2026-10-02
-DVN,Devon Energy Corporation,Energy,44.76,1,Rango · Fase B,1,39.74,52.0,31.5,1.73,-1.71,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-25
-ECL,Ecolab Inc.,Basic Materials,310.43,1,Rango · Fase B,3,241.85,306.79,25.7,1.2,9.2,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-14
-EMR,Emerson Electric Company,Industrials,167.8,1,Rango · Fase B,3,121.3,163.73,29.2,1.44,11.8,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-08-07
-EQT,EQT Corporation,Energy,52.81,2,Spring/Test · Fase C,1,48.68,67.62,19.9,1.05,-6.29,True,4,7,No cumple,Test (vol bajo),2026-11-27
-ERIE,Erie Indemnity Company,Financial Services,277.88,1,Rango · Fase B,2,202.12,282.74,44.0,0.91,8.27,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-14
-ESS,"Essex Property Trust, Inc.",Real Estate,272.76,1,Rango · Fase B,3,230.19,296.07,16.0,0.63,0.67,False,3,7,No cumple,Rango detectado,2025-04-11
-EXC,Exelon Corporation,Utilities,46.12,1,Rango · Fase B,1,39.73,49.17,21.0,1.18,-0.23,True,3,7,No cumple,Rango detectado,2026-09-25
-EXE,Expand Energy Corporation,Energy,87.66,2,Spring/Test · Fase C,1,88.43,118.32,23.7,0.96,-11.16,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-11-13
-EXR,Extra Space Storage Inc,Real Estate,159.32,5,Ruptura · Fase E (Etapa 2),2,122.39,146.54,25.0,1.18,10.12,False,4,7,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-FANG,"Diamondback Energy, Inc.",Energy,187.77,1,Rango · Fase B,1,168.07,215.49,28.2,0.75,0.43,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
-FAST,Fastenal Company,Industrials,53.26,5,Ruptura · Fase E (Etapa 2),2,38.15,49.3,29.1,1.39,11.02,False,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-10-16
-FERG,Ferguson Enterprises Inc.,Industrials,259.83,2,Spring/Test · Fase C,1,212.13,265.96,25.9,1.55,7.1,True,3,5,No cumple,Test (vol bajo),2026-10-09
-FITB,Fifth Third Bancorp,Financial Services,50.8,1,Rango · Fase B,3,43.26,59.01,20.2,0.72,-2.68,False,3,5,No cumple,Rango detectado,2026-09-18
-FTV,Fortive Corporation,Technology,67.93,5,Ruptura · Fase E (Etapa 2),2,45.15,62.24,27.4,1.42,12.31,True,6,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-30
-GEHC,GE HealthCare Technologies Inc.,Healthcare,83.32,5,Ruptura · Fase E (Etapa 2),2,58.68,75.86,46.2,1.53,11.61,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-GILD,"Gilead Sciences, Inc.",Healthcare,174.21,5,Ruptura · Fase E (Etapa 2),2,119.92,154.51,49.8,1.37,21.25,True,2,7,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-GIS,"General Mills, Inc.",Consumer Defensive,33.73,2,Spring/Test · Fase C,1,30.63,42.02,35.3,1.41,-11.48,False,1,7,No cumple,Spring,2026-10-02
-HAL,Halliburton Company,Energy,32.26,2,Spring/Test · Fase C,4,30.37,41.47,34.0,0.91,-9.27,True,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
-HAS,"Hasbro, Inc.",Consumer Cyclical,113.0,5,Ruptura · Fase E (Etapa 2),2,74.19,100.66,67.0,1.84,19.28,False,6,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-23
-HBAN,Huntington Bancshares Incorpora,Financial Services,14.67,2,Spring/Test · Fase C,1,14.61,18.9,29.3,0.67,-12.89,False,3,5,No cumple,Spring (vol bajo),2026-11-27
-HCA,"HCA Healthcare, Inc.",Healthcare,456.92,5,Ruptura · Fase E (Etapa 2),2,353.34,478.86,47.6,1.91,-1.55,False,4,5,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-HD,"Home Depot, Inc. (The)",Consumer Cyclical,356.33,4,LPS · Fase D,1,284.85,389.18,31.2,0.93,3.37,True,5,7,CANDIDATO ✓,LPS,2026-07-24
-HON,Honeywell International Inc.,Industrials,236.28,3,CHoCH/SOS · Fase D,1,204.17,254.25,27.5,1.46,1.4,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
-HRL,Hormel Foods Corporation,Consumer Defensive,22.07,2,Spring/Test · Fase C,1,19.17,26.03,38.7,0.88,-3.89,True,4,7,No cumple,Test,2026-10-16
-HSIC,"Henry Schein, Inc.",Healthcare,83.94,1,Rango · Fase B,3,68.7,92.18,19.9,1.31,0.85,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-28
-HSY,The Hershey Company,Consumer Defensive,177.96,2,Spring/Test · Fase C,1,165.07,219.62,22.0,0.94,-6.35,True,5,7,Vigilar: falta CHoCH,Test,2026-11-06
-HUBB,Hubbell Inc,Industrials,448.74,2,Spring/Test · Fase C,4,434.19,560.1,35.9,0.7,-8.16,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-12-04
-IBKR,"Interactive Brokers Group, Inc.",Financial Services,76.61,1,Rango · Fase B,1,70.54,98.47,39.6,0.58,-6.51,True,5,6,Vigilar: falta CHoCH,Rango detectado,2026-12-04
-ICE,Intercontinental Exchange Inc.,Financial Services,179.86,5,Ruptura · Fase E (Etapa 2),2,121.39,169.13,49.6,1.52,11.44,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
-IDXX,"IDEXX Laboratories, Inc.",Healthcare,720.92,3,CHoCH/SOS · Fase D,2,523.38,726.41,46.6,1.63,17.06,True,7,7,CANDIDATO ✓,CHoCH + SOS,2026-08-07
-INVH,Invitation Homes Inc.,Real Estate,27.96,2,Spring/Test · Fase C,3,25.82,30.55,18.7,0.8,0.33,True,5,7,Vigilar: falta CHoCH,Spring,2026-11-20
-IR,Ingersoll Rand Inc.,Industrials,88.08,1,Rango · Fase B,1,68.04,94.46,31.4,1.11,5.13,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-08-28
-IRM,Iron Mountain Incorporated (Del,Real Estate,107.25,2,Spring/Test · Fase C,1,103.44,133.64,31.7,1.16,-4.78,False,4,5,No cumple,Spring (vol bajo),2026-11-27
-JBHT,"J.B. Hunt Transport Services, I",Industrials,237.5,1,Rango · Fase B,1,215.48,298.64,38.6,0.56,-2.91,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-KDP,Keurig Dr Pepper Inc.,Consumer Defensive,35.12,5,Ruptura · Fase E (Etapa 2),2,24.53,33.58,34.6,1.13,13.87,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-KHC,The Kraft Heinz Company,Consumer Defensive,25.55,4,LPS · Fase D,3,20.9,26.92,27.7,1.22,5.79,True,2,7,"Técnico sí, fundamental débil",LPS,2026-08-14
-KKR,KKR & Co. Inc.,Financial Services,96.16,2,Spring/Test · Fase C,1,84.34,116.33,38.4,1.44,-7.83,True,4,6,No cumple,Shakeout,2026-10-16
-KMB,Kimberly-Clark Corporation,Consumer Defensive,109.27,2,Spring/Test · Fase C,1,92.69,125.12,22.9,1.73,4.66,True,5,7,Vigilar: falta CHoCH,Test,2026-06-05
-KR,Kroger Company (The),Consumer Defensive,66.94,3,CHoCH/SOS · Fase D,1,53.48,74.18,34.3,1.69,2.54,False,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
-LEN,Lennar Corporation,Consumer Cyclical,79.51,1,Rango · Fase B,1,71.78,94.84,32.7,0.63,-15.95,False,4,7,No cumple,Rango detectado,2026-10-30
-LMT,Lockheed Martin Corporation,Industrials,606.65,1,Rango · Fase B,1,481.3,663.62,35.7,1.38,5.8,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-04
-LOW,"Lowe's Companies, Inc.",Consumer Cyclical,236.47,3,CHoCH/SOS · Fase D,1,177.33,232.68,35.0,1.25,1.2,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
-LYB,LyondellBasell Industries NV,Basic Materials,55.7,1,Rango · Fase B,1,50.83,68.47,33.7,1.32,-9.33,False,5,6,Vigilar: falta CHoCH,Rango detectado,2026-11-20
-MA,Mastercard Incorporated,Financial Services,672.19,5,Ruptura · Fase E (Etapa 2),2,460.65,597.14,41.9,1.73,19.24,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
-MAA,Mid-America Apartment Communiti,Real Estate,117.01,3,CHoCH/SOS · Fase D,1,115.93,133.61,26.1,0.56,-9.36,False,3,7,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-06-05
-MAS,Masco Corporation,Industrials,86.37,5,Ruptura · Fase E (Etapa 2),2,57.29,77.84,32.9,1.46,18.45,True,4,5,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-MCD,McDonald's Corporation,Consumer Cyclical,278.6,1,Rango · Fase B,1,227.61,285.26,25.3,0.81,-3.88,True,4,5,No cumple,Rango detectado,2026-11-13
-MCK,McKesson Corporation,Healthcare,1055.26,5,Ruptura · Fase E (Etapa 2),2,721.48,995.97,50.8,1.51,17.05,False,5,5,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
-MCO,Moody's Corporation,Financial Services,487.92,4,LPS · Fase D,3,373.24,517.3,22.1,1.05,0.69,False,5,7,CANDIDATO ✓,LPS,2026-05-15
-MDLZ,"Mondelez International, Inc.",Consumer Defensive,66.96,5,Ruptura · Fase E (Etapa 2),2,49.9,62.22,20.3,1.35,9.42,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-MDT,Medtronic plc.,Healthcare,94.56,3,CHoCH/SOS · Fase D,2,74.62,102.92,39.2,2.16,3.29,False,4,5,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-07-03
-META,"Meta Platforms, Inc.",Communication Services,646.3,5,Ruptura · Fase E (Etapa 2),1,519.37,690.33,48.8,0.82,0.09,True,7,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-09-25
-MKC,"McCormick & Company, Incorporat",Consumer Defensive,48.06,1,Rango · Fase B,1,42.79,56.27,31.5,1.04,-12.8,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
-MLM,"Martin Marietta Materials, Inc.",Basic Materials,541.6,1,Rango · Fase B,1,464.2,640.15,37.9,0.41,-8.85,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
-MMM,3M Company,Industrials,191.92,5,Ruptura · Fase E (Etapa 2),2,137.44,183.32,30.3,1.77,15.33,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
-MRSH,Marsh,Financial Services,214.41,5,Ruptura · Fase E (Etapa 2),2,156.36,190.14,38.5,1.37,16.15,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
-MSCI,MSCI Inc.,Financial Services,667.9,1,Rango · Fase B,3,493.99,635.98,27.7,1.08,12.92,True,5,5,Vigilar: falta CHoCH,Rango detectado,2026-05-29
-MSI,"Motorola Solutions, Inc.",Technology,560.12,5,Ruptura · Fase E (Etapa 2),2,373.42,486.23,44.6,1.75,23.93,True,5,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
-NDAQ,"Nasdaq, Inc.",Financial Services,112.85,5,Ruptura · Fase E (Etapa 2),2,76.31,100.77,48.9,2.77,18.81,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-NEE,"NextEra Energy, Inc.",Utilities,87.47,1,Rango · Fase B,1,73.87,96.59,21.4,1.35,-0.09,True,4,7,No cumple,Rango detectado,2026-10-02
-NI,NiSource Inc,Utilities,45.08,1,Rango · Fase B,1,38.16,48.55,27.2,0.91,-0.53,True,4,7,No cumple,Rango detectado,2026-10-09
-NOC,Northrop Grumman Corporation,Industrials,565.61,1,Rango · Fase B,1,467.99,589.21,25.9,1.23,-5.84,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-NVR,"NVR, Inc.",Consumer Cyclical,5714.29,2,Spring/Test · Fase C,1,5501.01,7663.17,29.3,0.94,-15.57,False,5,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
-NWS,News Corporation,Communication Services,28.79,1,Rango · Fase B,1,27.7,35.65,28.7,0.84,-6.66,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
-NWSA,News Corporation,Communication Services,25.96,1,Rango · Fase B,1,24.27,31.55,30.0,1.39,-4.82,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
-ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,93.08,3,CHoCH/SOS · Fase D,1,86.77,105.23,17.9,1.29,-0.58,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-08-07
-OTIS,Otis Worldwide Corporation,Industrials,78.88,3,CHoCH/SOS · Fase D,1,63.21,77.32,27.7,0.9,-0.41,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-10-30
-OXY,Occidental Petroleum Corporatio,Energy,56.08,1,Rango · Fase B,1,47.55,63.77,36.6,1.11,0.89,False,7,7,Vigilar: falta CHoCH,Rango detectado,2026-10-02
-PCAR,PACCAR Inc.,Industrials,109.18,1,Rango · Fase B,1,99.74,138.41,38.8,1.1,-9.3,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
-PEG,Public Service Enterprise Group,Utilities,76.56,2,Spring/Test · Fase C,1,69.72,82.99,25.4,1.04,-3.42,True,2,7,No cumple,Test,2026-10-16
-PEP,"Pepsico, Inc.",Consumer Defensive,141.37,3,CHoCH/SOS · Fase D,1,123.47,156.66,20.1,0.9,-4.39,True,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-13
-PG,Procter & Gamble Company (The),Consumer Defensive,174.32,5,Ruptura · Fase E (Etapa 2),2,134.24,156.02,25.3,1.64,14.12,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
-PGR,Progressive Corporation (The),Financial Services,229.37,3,CHoCH/SOS · Fase D,1,189.02,239.26,21.3,1.2,5.39,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-23
-PH,Parker-Hannifin Corporation,Industrials,955.17,1,Rango · Fase B,3,811.67,1095.44,26.5,0.97,-0.58,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-08-21
-PHM,"PulteGroup, Inc.",Consumer Cyclical,126.98,3,CHoCH/SOS · Fase D,1,110.71,143.57,30.5,1.1,-0.56,False,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-26
-PM,Philip Morris International Inc,Consumer Defensive,185.55,3,CHoCH/SOS · Fase D,3,149.1,205.99,26.5,1.08,1.58,False,4,5,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-10-09
-PPG,"PPG Industries, Inc.",Basic Materials,123.7,3,CHoCH/SOS · Fase D,1,94.29,130.22,26.7,1.01,8.22,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-12
-PPL,PPL Corporation,Utilities,35.63,1,Rango · Fase B,1,31.56,38.84,17.4,1.26,-2.46,False,4,7,No cumple,Rango detectado,2026-10-16
-REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,998.61,5,Ruptura · Fase E (Etapa 2),2,608.36,817.11,70.8,2.0,27.66,True,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
-RF,Regions Financial Corporation,Financial Services,27.09,1,Rango · Fase B,3,23.98,31.8,23.0,1.17,-5.01,False,5,5,Vigilar: falta CHoCH,Rango detectado,2026-08-14
-RMD,ResMed Inc.,Healthcare,236.41,3,CHoCH/SOS · Fase D,1,179.26,241.73,38.8,1.27,1.32,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-09-18
-ROK,"Rockwell Automation, Inc.",Industrials,400.58,1,Rango · Fase B,1,360.47,494.05,37.1,0.97,-6.44,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
-ROP,"Roper Technologies, Inc.",Technology,488.5,5,Ruptura · Fase E (Etapa 2),2,304.43,409.23,59.3,1.98,24.03,True,7,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-30
-RSG,"Republic Services, Inc.",Industrials,248.78,4,LPS · Fase D,2,199.03,254.37,27.2,1.74,10.66,False,6,7,CANDIDATO ✓,LPS,2026-08-07
-RTX,RTX Corporation,Industrials,203.76,1,Rango · Fase B,3,168.87,225.56,28.4,1.39,2.77,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-09-04
-SBAC,SBA Communications Corporation,Real Estate,177.29,2,Spring/Test · Fase C,4,159.27,220.13,31.9,0.97,-8.08,False,3,5,No cumple,Spring,2026-10-09
-SBUX,Starbucks Corporation,Consumer Cyclical,110.01,1,Rango · Fase B,3,84.12,109.23,29.1,1.26,9.54,True,4,5,No cumple,Rango detectado,2026-08-21
-SHW,Sherwin-Williams Company (The),Basic Materials,358.43,4,LPS · Fase D,1,299.42,374.24,24.5,1.09,4.68,True,6,7,CANDIDATO ✓,LPS,2026-07-24
-SLB,SLB Limited,Energy,49.91,1,Rango · Fase B,1,44.36,60.15,35.6,1.22,-2.27,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
-SPGI,S&P Global Inc.,Financial Services,468.0,3,CHoCH/SOS · Fase D,1,357.79,498.27,31.0,0.95,6.34,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-30
-SRE,DBA Sempra,Utilities,80.56,1,Rango · Fase B,1,76.21,99.49,25.3,0.94,-10.44,True,4,7,No cumple,Rango detectado,2026-10-02
-STE,STERIS plc (Ireland),Healthcare,258.55,4,LPS · Fase D,2,193.46,266.44,35.4,1.15,9.36,True,6,7,CANDIDATO ✓,LPS,2026-09-25
-STZ,"Constellation Brands, Inc.",Consumer Defensive,143.89,3,CHoCH/SOS · Fase D,1,109.73,150.74,36.2,0.78,-0.32,True,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
-SW,Smurfit WestRock plc,Consumer Cyclical,41.2,1,Rango · Fase B,1,37.39,50.98,36.3,1.37,-4.42,False,4,7,No cumple,Rango detectado,2026-11-20
-SYF,Synchrony Financial,Financial Services,67.27,4,LPS · Fase D,1,62.27,80.46,24.0,0.68,-11.28,False,3,5,"Técnico sí, fundamental débil",LPS,2026-10-02
-SYK,Stryker Corporation,Healthcare,315.97,2,Spring/Test · Fase C,1,279.37,386.02,32.0,1.08,-5.63,False,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-10-16
-SYY,Sysco Corporation,Consumer Defensive,81.74,1,Rango · Fase B,3,66.76,89.92,16.7,0.78,0.69,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-07-31
-T,AT&T Inc.,Communication Services,23.05,1,Rango · Fase B,1,19.41,26.63,37.2,1.6,-7.3,True,4,7,No cumple,Rango detectado,2026-10-09
-TDG,Transdigm Group Incorporated,Industrials,1203.28,4,LPS · Fase D,1,1123.61,1463.03,27.1,1.02,-5.22,True,5,5,CANDIDATO ✓,LPS,2026-07-24
-TEL,TE Connectivity plc,Technology,212.98,2,Spring/Test · Fase C,1,188.94,249.68,21.4,0.78,-2.68,True,7,7,Vigilar: falta CHoCH,Shakeout,2026-07-24
-TFC,Truist Financial Corporation,Financial Services,47.28,1,Rango · Fase B,3,41.82,53.52,19.1,1.43,-4.84,False,2,5,No cumple,Rango detectado,2026-08-07
-TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,136.62,2,Spring/Test · Fase C,1,124.43,168.87,38.0,0.94,-11.19,True,6,7,Vigilar: falta CHoCH,Shakeout,2026-09-18
-TKO,"TKO Group Holdings, Inc.",Communication Services,203.78,3,CHoCH/SOS · Fase D,1,177.77,223.64,28.1,0.89,2.31,True,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
-TMUS,"T-Mobile US, Inc.",Communication Services,173.62,1,Rango · Fase B,1,142.74,196.34,37.5,1.18,-8.35,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-TSN,"Tyson Foods, Inc.",Consumer Defensive,62.87,3,CHoCH/SOS · Fase D,1,50.29,67.7,31.6,1.4,4.33,True,5,6,CANDIDATO ✓,CHoCH + SOS,2026-11-20
-TT,Trane Technologies plc,Industrials,428.31,2,Spring/Test · Fase C,1,391.53,504.68,31.4,0.72,-5.36,True,7,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
-TTWO,"Take-Two Interactive Software, ",Communication Services,240.29,4,LPS · Fase D,1,189.45,264.79,44.6,0.84,5.13,True,2,6,"Técnico sí, fundamental débil",LPS,2026-06-12
-TXN,Texas Instruments Incorporated,Technology,284.85,1,Rango · Fase B,1,244.81,330.71,35.1,0.92,11.21,False,7,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-TXT,Textron Inc.,Industrials,83.26,1,Rango · Fase B,1,71.87,97.56,35.4,1.27,-8.21,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
-UBER,"Uber Technologies, Inc.",Technology,66.13,3,CHoCH/SOS · Fase D,1,67.19,85.61,30.1,0.92,-12.69,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-08-21
-UDR,"UDR, Inc.",Real Estate,36.68,1,Rango · Fase B,3,32.42,41.18,25.4,0.69,-0.68,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-07-31
-UHS,"Universal Health Services, Inc.",Healthcare,174.65,1,Rango · Fase B,1,139.77,190.35,46.3,1.51,-6.9,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-16
-ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,649.18,5,Ruptura · Fase E (Etapa 2),2,443.6,615.0,51.9,1.64,10.79,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
-UPS,"United Parcel Service, Inc.",Industrials,117.76,3,CHoCH/SOS · Fase D,1,89.25,115.16,31.2,1.17,12.73,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-05
-VICI,VICI Properties Inc.,Real Estate,24.51,2,Spring/Test · Fase C,1,22.54,28.48,23.5,0.89,-8.87,False,5,7,Vigilar: falta CHoCH,Spring,2026-10-09
-VLTO,Veralto Corp,Industrials,120.05,5,Ruptura · Fase E (Etapa 2),2,79.8,102.97,48.8,2.39,21.68,True,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
-VMC,Vulcan Materials Company (Holdi,Basic Materials,286.55,2,Spring/Test · Fase C,1,250.92,328.59,35.2,0.9,-1.17,True,5,7,Vigilar: falta CHoCH,Test,2026-10-16
-VMRK,Vivmark Residential,Real Estate,65.14,1,Rango · Fase B,3,55.63,70.66,20.5,0.81,1.42,False,3,6,No cumple,Rango detectado,2026-08-21
-VRSK,"Verisk Analytics, Inc.",Industrials,205.14,1,Rango · Fase B,1,161.51,225.48,39.6,1.06,4.27,True,5,5,Vigilar: falta CHoCH,Rango detectado,2026-11-13
-VRSN,"VeriSign, Inc.",Technology,334.07,5,Ruptura · Fase E (Etapa 2),2,222.05,305.09,39.0,1.84,20.08,True,5,5,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
-WFC,Wells Fargo & Company,Financial Services,81.86,4,LPS · Fase D,3,71.94,95.61,17.9,1.97,-4.63,False,4,5,"Técnico sí, fundamental débil",LPS,2026-07-31
-WMT,Walmart Inc.,Consumer Defensive,126.64,3,CHoCH/SOS · Fase D,1,106.53,134.84,30.4,1.31,3.63,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
-XOM,ExxonMobil Holdings Corporation,Energy,163.06,5,Ruptura · Fase E (Etapa 2),2,133.24,173.0,40.6,1.28,6.12,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
-XYZ,"Block, Inc.",Technology,79.81,1,Rango · Fase B,1,65.46,89.39,36.6,1.36,9.14,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
-ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,105.72,5,Ruptura · Fase E (Etapa 2),2,78.7,100.68,34.8,1.29,11.29,False,4,7,"Técnico sí, fundamental débil",Ruptura Etapa 2,2026-11-06
+A,"Agilent Technologies, Inc.",Healthcare,181.73,5,Ruptura · Fase E (Etapa 2),2,107.98,149.25,53.3,1.15,26.97,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-09-25
+ABT,Abbott Laboratories,Healthcare,102.11,1,Rango · Fase B,1,83.84,117.07,36.2,1.62,-3.97,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
+ADI,"Analog Devices, Inc.",Technology,365.89,2,Spring/Test · Fase C,1,343.94,444.56,48.1,0.79,-0.71,False,7,7,Vigilar: falta CHoCH,Shakeout,2026-11-27
+ADM,Archer-Daniels-Midland Company,Consumer Defensive,67.23,1,Rango · Fase B,1,64.21,88.09,37.2,0.9,-9.71,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
+AJG,Arthur J. Gallagher & Co.,Financial Services,287.73,5,Ruptura · Fase E (Etapa 2),2,189.61,264.47,42.0,1.88,17.03,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+ALGN,"Align Technology, Inc.",Healthcare,154.9,1,Rango · Fase B,1,138.05,192.45,38.3,0.89,-10.32,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
+ALLE,Allegion plc,Industrials,192.74,5,Ruptura · Fase E (Etapa 2),2,124.05,171.99,54.6,1.31,20.94,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
+AMCR,Amcor plc,Consumer Cyclical,44.69,1,Rango · Fase B,1,34.63,48.04,34.5,1.12,4.69,True,4,7,No cumple,Rango detectado,2026-07-24
+AMT,American Tower Corporation (REI,Real Estate,181.78,1,Rango · Fase B,1,158.35,192.15,27.9,0.9,0.57,False,4,7,No cumple,Rango detectado,2026-08-28
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,258.78,1,Rango · Fase B,3,196.0,273.88,27.3,1.01,3.77,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-05-01
+AOS,A.O. Smith Corporation,Industrials,66.37,3,CHoCH/SOS · Fase D,1,57.52,80.43,25.6,1.04,1.48,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-08-07
+APO,"Apollo Global Management, Inc. ",Financial Services,124.28,2,Spring/Test · Fase C,1,109.75,143.04,30.8,1.98,-2.63,True,0,5,No cumple,Spring (vol bajo),2026-10-23
+AVY,Avery Dennison Corporation,Consumer Cyclical,185.55,3,CHoCH/SOS · Fase D,1,156.42,195.1,28.9,1.16,4.57,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
+AXP,American Express Company,Financial Services,313.06,3,CHoCH/SOS · Fase D,1,288.37,383.18,22.2,0.95,-7.15,False,5,6,CANDIDATO ✓,CHoCH (sin volumen),2026-06-26
+AZO,"AutoZone, Inc.",Consumer Cyclical,3156.61,3,CHoCH/SOS · Fase D,1,2902.2,3887.03,25.5,1.14,-6.64,False,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-10-23
+BALL,Ball Corporation,Consumer Cyclical,66.45,1,Rango · Fase B,1,51.64,67.13,34.3,1.53,7.45,False,4,6,No cumple,Rango detectado,2026-08-14
+BDX,"Becton, Dickinson and Company",Healthcare,215.12,5,Ruptura · Fase E (Etapa 2),2,140.0,183.77,59.9,1.67,24.52,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+BF-B,Brown Forman Inc,Consumer Defensive,29.61,4,LPS · Fase D,3,22.23,30.85,28.1,1.28,6.19,False,6,7,CANDIDATO ✓,LPS,2026-10-02
+BLK,"BlackRock, Inc.",Financial Services,1158.36,4,LPS · Fase D,1,907.59,1194.41,31.8,1.52,5.72,False,6,7,CANDIDATO ✓,LPS,2026-09-18
+BR,"Broadridge Financial Solutions,",Technology,178.93,1,Rango · Fase B,2,133.01,185.77,47.4,1.8,0.79,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-09-11
+BRO,"Brown & Brown, Inc.",Financial Services,75.61,3,CHoCH/SOS · Fase D,2,54.74,76.07,38.2,1.16,7.14,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-27
+BXP,"BXP, Inc.",Real Estate,63.26,1,Rango · Fase B,1,57.05,74.09,29.2,0.99,-0.15,False,4,6,No cumple,Rango detectado,2026-11-13
+CAH,"Cardinal Health, Inc.",Healthcare,268.23,5,Ruptura · Fase E (Etapa 2),2,179.64,244.3,43.1,0.98,16.36,False,5,5,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+CBRE,CBRE Group Inc,Real Estate,135.35,2,Spring/Test · Fase C,1,125.78,174.27,28.9,0.9,-8.16,True,6,7,Vigilar: falta CHoCH,Test,2026-10-30
+CEG,Constellation Energy Corporatio,Utilities,263.5,1,Rango · Fase B,1,227.93,316.28,35.7,1.08,-9.95,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
+CHD,"Church & Dwight Company, Inc.",Consumer Defensive,113.48,5,Ruptura · Fase E (Etapa 2),2,80.51,105.08,24.4,1.66,13.56,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+CI,The Cigna Group,Healthcare,269.22,3,CHoCH/SOS · Fase D,1,253.96,299.92,21.6,1.12,-5.99,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
+CL,Colgate-Palmolive Company,Consumer Defensive,98.46,5,Ruptura · Fase E (Etapa 2),2,74.38,92.79,21.9,1.49,8.06,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+CLX,Clorox Company (The),Consumer Defensive,111.99,2,Spring/Test · Fase C,1,82.52,112.33,44.4,1.08,10.81,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-10-16
+CMCSA,Comcast Corporation,Communication Services,24.91,1,Rango · Fase B,1,20.48,26.93,31.5,1.34,-5.17,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-13
+CMG,"Chipotle Mexican Grill, Inc.",Consumer Cyclical,38.6,3,CHoCH/SOS · Fase D,1,29.75,41.52,43.1,1.29,7.86,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-07-31
+CMS,CMS Energy Corporation,Utilities,70.85,1,Rango · Fase B,1,61.79,77.61,25.6,1.05,-3.07,True,3,7,No cumple,Rango detectado,2026-10-09
+COF,Capital One Financial Corporati,Financial Services,179.46,4,LPS · Fase D,1,172.91,239.56,30.9,0.94,-13.84,False,4,5,"Técnico sí, fundamental débil",LPS,2026-10-02
+COP,ConocoPhillips,Energy,137.51,5,Ruptura · Fase E (Etapa 2),2,101.34,140.69,51.2,1.09,13.07,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+COR,"Cencora, Inc.",Healthcare,352.2,5,Ruptura · Fase E (Etapa 2),2,243.32,338.07,35.5,1.99,6.37,True,5,6,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
+CPRT,"Copart, Inc.",Industrials,27.77,1,Rango · Fase B,1,25.72,35.66,34.6,1.24,-18.58,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
+CPT,Camden Property Trust,Real Estate,98.3,1,Rango · Fase B,3,93.6,118.52,24.9,0.58,-7.64,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-07-17
+CSCO,"Cisco Systems, Inc.",Technology,109.06,1,Rango · Fase B,1,89.99,125.48,39.4,0.54,9.56,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-12-04
+CSGP,"CoStar Group, Inc.",Real Estate,32.56,1,Rango · Fase B,1,25.89,35.63,37.6,0.74,-19.88,True,5,6,Vigilar: falta CHoCH,Rango detectado,2026-12-04
+CTAS,Cintas Corporation,Industrials,218.39,5,Ruptura · Fase E (Etapa 2),2,159.94,207.5,39.5,1.04,10.47,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
+CVX,Chevron Corporation,Energy,212.33,5,Ruptura · Fase E (Etapa 2),2,162.01,215.99,44.8,1.1,10.19,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+DD,"DuPont de Nemours, Inc.",Basic Materials,160.27,3,CHoCH/SOS · Fase D,1,122.33,153.05,31.1,1.36,13.84,True,4,6,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-11-13
+DE,Deere & Company,Industrials,665.79,1,Rango · Fase B,3,512.59,704.2,29.9,1.81,9.37,False,4,7,No cumple,Rango detectado,2026-09-18
+DG,Dollar General Corporation,Consumer Defensive,134.02,1,Rango · Fase B,1,98.57,133.5,41.2,0.99,2.47,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-11
+DHI,"D.R. Horton, Inc.",Consumer Cyclical,147.1,2,Spring/Test · Fase C,1,130.52,169.71,30.6,0.67,-2.85,False,5,7,Vigilar: falta CHoCH,Spring,2026-10-16
+DHR,Danaher Corporation,Healthcare,228.38,5,Ruptura · Fase E (Etapa 2),2,160.31,219.54,44.1,1.43,7.92,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+DIS,Walt Disney Company (The),Communication Services,129.95,5,Ruptura · Fase E (Etapa 2),2,87.96,122.91,42.3,1.96,19.38,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
+DLR,"Digital Realty Trust, Inc.",Real Estate,171.25,2,Spring/Test · Fase C,1,162.19,206.06,28.3,1.06,-6.01,False,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
+DOV,Dover Corporation,Industrials,211.75,2,Spring/Test · Fase C,1,187.24,232.44,26.6,1.0,-0.46,True,7,7,Vigilar: falta CHoCH,Test (vol bajo),2026-10-09
+DPZ,Domino's Pizza Inc,Consumer Cyclical,356.46,1,Rango · Fase B,1,280.27,377.45,32.0,1.26,-0.84,True,4,5,No cumple,Rango detectado,2026-09-18
+DRI,"Darden Restaurants, Inc.",Consumer Cyclical,243.98,5,Ruptura · Fase E (Etapa 2),2,163.8,217.94,29.6,1.32,16.18,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+DTE,DTE Energy Company,Utilities,138.73,2,Spring/Test · Fase C,1,120.24,154.34,29.0,1.26,-2.13,True,4,7,No cumple,Shakeout,2026-10-02
+DVN,Devon Energy Corporation,Energy,43.42,1,Rango · Fase B,1,39.74,52.0,31.5,1.75,-4.63,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-25
+ECL,Ecolab Inc.,Basic Materials,312.3,1,Rango · Fase B,3,241.85,306.79,25.7,1.36,9.8,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-14
+EMR,Emerson Electric Company,Industrials,169.5,1,Rango · Fase B,3,121.3,163.73,29.9,1.45,12.86,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-08-07
+EQT,EQT Corporation,Energy,51.39,2,Spring/Test · Fase C,1,48.68,67.62,19.9,0.94,-8.8,True,4,7,No cumple,Test (vol bajo),2026-11-27
+ERIE,Erie Indemnity Company,Financial Services,275.03,1,Rango · Fase B,2,202.12,282.74,44.0,0.9,7.13,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-14
+ESS,"Essex Property Trust, Inc.",Real Estate,274.04,1,Rango · Fase B,3,230.19,296.07,16.0,0.62,1.09,True,3,7,No cumple,Rango detectado,2025-04-11
+EXC,Exelon Corporation,Utilities,46.26,1,Rango · Fase B,1,39.73,49.17,21.0,1.16,0.02,True,3,7,No cumple,Rango detectado,2026-09-25
+EXE,Expand Energy Corporation,Energy,86.09,2,Spring/Test · Fase C,1,88.43,118.32,23.7,0.87,-12.76,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-11-13
+EXR,Extra Space Storage Inc,Real Estate,160.64,5,Ruptura · Fase E (Etapa 2),2,122.39,146.54,25.0,1.16,10.97,False,4,7,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+FANG,"Diamondback Energy, Inc.",Energy,181.5,1,Rango · Fase B,1,168.07,215.49,28.2,0.69,-2.91,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-06
+FAST,Fastenal Company,Industrials,53.61,5,Ruptura · Fase E (Etapa 2),2,38.15,49.3,29.1,1.59,11.68,False,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-10-16
+FERG,Ferguson Enterprises Inc.,Industrials,260.63,2,Spring/Test · Fase C,1,212.13,265.96,25.9,1.54,7.37,True,3,5,No cumple,Test (vol bajo),2026-10-09
+FITB,Fifth Third Bancorp,Financial Services,49.77,1,Rango · Fase B,3,43.26,59.01,20.6,0.7,-4.65,False,3,5,No cumple,Rango detectado,2026-09-18
+FTV,Fortive Corporation,Technology,68.0,5,Ruptura · Fase E (Etapa 2),2,45.15,62.24,27.4,1.43,12.38,True,6,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-30
+GEHC,GE HealthCare Technologies Inc.,Healthcare,82.72,5,Ruptura · Fase E (Etapa 2),2,58.68,75.86,46.2,1.51,10.77,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+GILD,"Gilead Sciences, Inc.",Healthcare,171.8,5,Ruptura · Fase E (Etapa 2),2,119.92,154.51,49.8,1.35,19.56,True,2,7,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+GIS,"General Mills, Inc.",Consumer Defensive,33.33,2,Spring/Test · Fase C,1,30.63,42.02,35.3,1.39,-12.55,False,1,7,No cumple,Spring,2026-10-02
+HAL,Halliburton Company,Energy,31.57,2,Spring/Test · Fase C,4,30.21,41.26,34.0,0.9,-10.77,False,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
+HAS,"Hasbro, Inc.",Consumer Cyclical,111.86,5,Ruptura · Fase E (Etapa 2),2,74.19,100.66,67.0,1.86,18.06,False,6,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-23
+HBAN,Huntington Bancshares Incorpora,Financial Services,14.34,2,Spring/Test · Fase C,1,14.61,18.9,29.7,0.66,-14.85,False,3,5,No cumple,Spring (vol bajo),2026-11-27
+HCA,"HCA Healthcare, Inc.",Healthcare,461.93,5,Ruptura · Fase E (Etapa 2),2,353.34,478.86,47.6,1.88,-0.53,False,4,5,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+HD,"Home Depot, Inc. (The)",Consumer Cyclical,354.87,4,LPS · Fase D,1,284.85,389.18,31.2,0.92,2.91,True,5,7,CANDIDATO ✓,LPS,2026-07-24
+HON,Honeywell International Inc.,Industrials,237.32,3,CHoCH/SOS · Fase D,1,204.17,254.25,27.5,1.48,1.8,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
+HRL,Hormel Foods Corporation,Consumer Defensive,19.51,2,Spring/Test · Fase C,1,19.17,26.03,39.2,0.82,-14.89,False,4,7,No cumple,Test,2026-12-04
+HSIC,"Henry Schein, Inc.",Healthcare,83.95,1,Rango · Fase B,3,68.7,92.18,19.9,1.29,0.82,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-28
+HSY,The Hershey Company,Consumer Defensive,176.96,2,Spring/Test · Fase C,1,165.07,219.62,22.0,0.91,-6.9,True,5,7,Vigilar: falta CHoCH,Test,2026-11-06
+HUBB,Hubbell Inc,Industrials,454.92,2,Spring/Test · Fase C,4,434.19,560.1,35.9,0.72,-6.96,True,6,7,Vigilar: falta CHoCH,Test (vol bajo),2026-12-04
+IBKR,"Interactive Brokers Group, Inc.",Financial Services,77.15,1,Rango · Fase B,1,70.54,98.47,39.6,0.58,-5.9,True,5,6,Vigilar: falta CHoCH,Rango detectado,2026-12-04
+ICE,Intercontinental Exchange Inc.,Financial Services,176.66,5,Ruptura · Fase E (Etapa 2),2,121.39,169.13,49.6,1.37,9.46,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,712.04,3,CHoCH/SOS · Fase D,2,523.38,726.41,46.6,1.42,15.6,True,7,7,CANDIDATO ✓,CHoCH + SOS,2026-08-07
+INVH,Invitation Homes Inc.,Real Estate,27.55,2,Spring/Test · Fase C,3,25.82,30.55,18.7,0.68,-1.15,True,5,7,Vigilar: falta CHoCH,Spring,2026-11-20
+IR,Ingersoll Rand Inc.,Industrials,88.47,1,Rango · Fase B,1,68.04,94.46,31.4,1.13,5.55,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-08-28
+IRM,Iron Mountain Incorporated (Del,Real Estate,106.81,2,Spring/Test · Fase C,1,103.44,133.64,31.7,1.17,-5.21,False,4,5,No cumple,Spring (vol bajo),2026-11-27
+JBHT,"J.B. Hunt Transport Services, I",Industrials,238.93,1,Rango · Fase B,1,215.48,298.64,38.6,0.58,-2.38,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
+KDP,Keurig Dr Pepper Inc.,Consumer Defensive,34.99,5,Ruptura · Fase E (Etapa 2),2,24.53,33.58,34.6,1.1,13.41,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+KHC,The Kraft Heinz Company,Consumer Defensive,25.45,4,LPS · Fase D,3,20.9,26.92,27.7,1.2,5.34,True,2,7,"Técnico sí, fundamental débil",LPS,2026-08-14
+KKR,KKR & Co. Inc.,Financial Services,96.76,2,Spring/Test · Fase C,1,84.34,116.33,38.4,1.46,-7.3,True,4,6,No cumple,Shakeout,2026-10-16
+KMB,Kimberly-Clark Corporation,Consumer Defensive,109.56,2,Spring/Test · Fase C,1,92.69,125.12,22.9,1.75,4.89,True,5,7,Vigilar: falta CHoCH,Test,2026-06-05
+KR,Kroger Company (The),Consumer Defensive,67.75,3,CHoCH/SOS · Fase D,1,53.48,74.18,34.3,1.63,3.71,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
+LEN,Lennar Corporation,Consumer Cyclical,78.92,1,Rango · Fase B,1,71.78,94.84,32.7,0.62,-16.6,False,4,7,No cumple,Rango detectado,2026-10-30
+LMT,Lockheed Martin Corporation,Industrials,618.28,1,Rango · Fase B,1,481.3,663.62,35.7,1.4,7.74,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-04
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,238.08,3,CHoCH/SOS · Fase D,1,177.33,232.68,35.0,1.26,1.84,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
+LYB,LyondellBasell Industries NV,Basic Materials,55.11,1,Rango · Fase B,1,50.83,68.47,33.7,1.29,-10.31,False,5,6,Vigilar: falta CHoCH,Rango detectado,2026-11-20
+MA,Mastercard Incorporated,Financial Services,666.83,5,Ruptura · Fase E (Etapa 2),2,460.65,597.14,41.9,1.52,18.26,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
+MAA,Mid-America Apartment Communiti,Real Estate,117.4,3,CHoCH/SOS · Fase D,1,115.93,133.61,26.1,0.55,-9.11,False,3,7,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-06-05
+MAS,Masco Corporation,Industrials,87.01,5,Ruptura · Fase E (Etapa 2),2,57.29,77.84,32.9,1.44,19.26,True,4,5,"Técnico sí, fundamental débil",Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+MCD,McDonald's Corporation,Consumer Cyclical,281.0,1,Rango · Fase B,1,227.61,285.26,25.3,0.89,-3.11,True,4,5,No cumple,Rango detectado,2026-11-13
+MCK,McKesson Corporation,Healthcare,1054.86,5,Ruptura · Fase E (Etapa 2),2,721.48,995.97,50.8,1.48,16.96,False,5,5,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-13
+MCO,Moody's Corporation,Financial Services,484.27,4,LPS · Fase D,3,373.24,517.3,22.1,1.04,-0.09,False,5,7,CANDIDATO ✓,LPS,2026-05-15
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,66.46,5,Ruptura · Fase E (Etapa 2),2,49.9,62.22,20.3,1.33,8.58,False,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+MDT,Medtronic plc.,Healthcare,92.97,3,CHoCH/SOS · Fase D,2,74.62,102.92,39.2,2.12,1.55,False,4,5,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-07-03
+META,"Meta Platforms, Inc.",Communication Services,627.51,5,Ruptura · Fase E (Etapa 2),1,519.37,690.33,48.8,0.75,-2.81,True,7,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-09-25
+MKC,"McCormick & Company, Incorporat",Consumer Defensive,48.37,1,Rango · Fase B,1,42.79,56.27,31.5,1.03,-12.29,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
+MLM,"Martin Marietta Materials, Inc.",Basic Materials,561.14,1,Rango · Fase B,1,464.2,640.15,37.9,0.5,-5.66,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
+MMM,3M Company,Industrials,190.97,5,Ruptura · Fase E (Etapa 2),2,137.44,183.32,30.3,1.56,14.72,True,5,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
+MRSH,Marsh,Financial Services,213.47,5,Ruptura · Fase E (Etapa 2),2,156.36,190.14,38.5,1.35,15.6,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
+MSCI,MSCI Inc.,Financial Services,656.21,1,Rango · Fase B,3,493.99,635.98,27.7,1.1,10.94,True,5,5,Vigilar: falta CHoCH,Rango detectado,2026-05-29
+MSI,"Motorola Solutions, Inc.",Technology,565.67,5,Ruptura · Fase E (Etapa 2),2,373.42,486.23,46.0,1.77,25.08,True,5,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
+NDAQ,"Nasdaq, Inc.",Financial Services,111.58,5,Ruptura · Fase E (Etapa 2),2,76.31,100.77,48.9,2.8,17.45,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+NEE,"NextEra Energy, Inc.",Utilities,87.44,1,Rango · Fase B,1,73.87,96.59,21.4,1.36,-0.16,True,4,7,No cumple,Rango detectado,2026-10-02
+NI,NiSource Inc,Utilities,44.81,1,Rango · Fase B,1,38.16,48.55,27.2,0.9,-1.16,True,4,7,No cumple,Rango detectado,2026-10-09
+NOC,Northrop Grumman Corporation,Industrials,585.63,3,CHoCH/SOS · Fase D,1,467.99,589.21,25.9,1.25,-2.61,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
+NVR,"NVR, Inc.",Consumer Cyclical,5646.67,2,Spring/Test · Fase C,1,5501.01,7663.17,29.3,0.92,-16.59,False,5,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
+NWS,News Corporation,Communication Services,28.91,1,Rango · Fase B,1,27.7,35.65,28.7,0.83,-6.31,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
+NWSA,News Corporation,Communication Services,25.83,1,Rango · Fase B,1,24.27,31.55,30.0,1.37,-5.33,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,90.85,3,CHoCH/SOS · Fase D,1,86.77,105.23,17.9,1.27,-2.96,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-08-07
+OTIS,Otis Worldwide Corporation,Industrials,78.42,3,CHoCH/SOS · Fase D,1,63.21,77.32,27.7,0.9,-1.02,True,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-10-30
+OXY,Occidental Petroleum Corporatio,Energy,55.0,1,Rango · Fase B,1,47.55,63.77,36.6,1.12,-1.06,False,7,7,Vigilar: falta CHoCH,Rango detectado,2026-10-02
+PCAR,PACCAR Inc.,Industrials,113.11,1,Rango · Fase B,1,99.74,138.41,38.8,1.25,-6.14,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-10-30
+PEG,Public Service Enterprise Group,Utilities,76.8,2,Spring/Test · Fase C,1,69.72,82.99,25.4,1.05,-3.16,True,2,7,No cumple,Test,2026-10-16
+PEP,"Pepsico, Inc.",Consumer Defensive,139.51,3,CHoCH/SOS · Fase D,1,123.47,156.66,20.1,0.89,-5.66,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-13
+PG,Procter & Gamble Company (The),Consumer Defensive,175.15,5,Ruptura · Fase E (Etapa 2),2,134.24,156.02,25.9,1.66,14.6,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
+PGR,Progressive Corporation (The),Financial Services,228.37,3,CHoCH/SOS · Fase D,1,189.02,239.26,21.3,1.18,4.89,False,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-23
+PH,Parker-Hannifin Corporation,Industrials,960.65,1,Rango · Fase B,3,811.67,1095.44,26.5,0.99,-0.07,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-08-21
+PHM,"PulteGroup, Inc.",Consumer Cyclical,126.98,3,CHoCH/SOS · Fase D,1,110.71,143.57,30.5,1.09,-0.6,False,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-26
+PM,Philip Morris International Inc,Consumer Defensive,188.05,3,CHoCH/SOS · Fase D,3,149.1,205.99,26.5,1.26,2.87,False,4,5,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-10-09
+PPG,"PPG Industries, Inc.",Basic Materials,124.41,3,CHoCH/SOS · Fase D,1,94.29,130.22,26.7,1.0,8.78,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-12
+PPL,PPL Corporation,Utilities,35.74,1,Rango · Fase B,1,31.56,38.84,17.4,1.28,-2.21,False,4,7,No cumple,Rango detectado,2026-10-16
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,1001.37,5,Ruptura · Fase E (Etapa 2),2,608.36,817.11,70.8,2.02,27.95,True,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
+RF,Regions Financial Corporation,Financial Services,26.5,1,Rango · Fase B,3,23.98,31.8,23.0,1.14,-7.08,False,5,5,Vigilar: falta CHoCH,Rango detectado,2026-08-14
+RMD,ResMed Inc.,Healthcare,235.0,3,CHoCH/SOS · Fase D,1,179.26,241.73,38.8,1.25,0.69,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-09-18
+ROK,"Rockwell Automation, Inc.",Industrials,406.93,1,Rango · Fase B,1,360.47,494.05,37.1,0.98,-5.02,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-11-20
+ROP,"Roper Technologies, Inc.",Technology,485.5,5,Ruptura · Fase E (Etapa 2),2,304.43,409.23,59.3,1.99,23.23,True,7,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-10-30
+RSG,"Republic Services, Inc.",Industrials,247.2,4,LPS · Fase D,2,199.03,254.37,27.2,1.69,9.93,False,6,7,CANDIDATO ✓,LPS,2026-08-07
+RTX,RTX Corporation,Industrials,205.49,3,CHoCH/SOS · Fase D,3,168.87,225.56,28.4,1.4,3.58,True,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
+SBAC,SBA Communications Corporation,Real Estate,173.75,2,Spring/Test · Fase C,4,159.27,220.13,31.9,0.96,-9.92,False,3,5,No cumple,Spring,2026-10-09
+SBUX,Starbucks Corporation,Consumer Cyclical,109.4,1,Rango · Fase B,3,84.12,109.23,29.1,1.27,8.9,True,4,5,No cumple,Rango detectado,2026-08-21
+SHW,Sherwin-Williams Company (The),Basic Materials,360.52,4,LPS · Fase D,1,299.42,374.24,24.5,1.08,5.23,True,6,7,CANDIDATO ✓,LPS,2026-07-24
+SLB,SLB Limited,Energy,49.15,1,Rango · Fase B,1,44.1,59.79,35.6,1.11,-3.2,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
+SPGI,S&P Global Inc.,Financial Services,461.07,3,CHoCH/SOS · Fase D,1,357.79,498.27,31.0,0.87,4.75,False,7,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-30
+SRE,DBA Sempra,Utilities,81.81,1,Rango · Fase B,1,76.21,99.49,25.3,0.96,-9.11,True,4,7,No cumple,Rango detectado,2026-10-02
+STE,STERIS plc (Ireland),Healthcare,255.99,4,LPS · Fase D,2,193.46,266.44,35.4,1.14,8.26,True,6,7,CANDIDATO ✓,LPS,2026-09-25
+STZ,"Constellation Brands, Inc.",Consumer Defensive,144.61,3,CHoCH/SOS · Fase D,1,109.73,150.74,36.2,0.79,0.13,True,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
+SW,Smurfit WestRock plc,Consumer Cyclical,42.15,1,Rango · Fase B,1,37.39,50.98,36.3,1.35,-2.3,False,4,7,No cumple,Rango detectado,2026-11-20
+SYF,Synchrony Financial,Financial Services,66.55,4,LPS · Fase D,1,62.27,80.46,24.6,0.67,-12.25,False,3,5,"Técnico sí, fundamental débil",LPS,2026-10-02
+SYK,Stryker Corporation,Healthcare,313.65,2,Spring/Test · Fase C,1,279.37,386.02,32.0,1.07,-6.35,False,6,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-10-16
+SYY,Sysco Corporation,Consumer Defensive,82.16,1,Rango · Fase B,3,66.76,89.92,16.7,0.77,1.16,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-07-31
+T,AT&T Inc.,Communication Services,22.89,1,Rango · Fase B,1,19.41,26.63,37.2,1.57,-7.97,True,4,7,No cumple,Rango detectado,2026-10-09
+TDG,Transdigm Group Incorporated,Industrials,1219.12,4,LPS · Fase D,1,1123.61,1463.03,27.1,1.03,-4.03,True,5,5,CANDIDATO ✓,LPS,2026-07-24
+TEL,TE Connectivity plc,Technology,216.41,2,Spring/Test · Fase C,1,188.94,249.68,21.4,0.78,-1.19,True,7,7,Vigilar: falta CHoCH,Shakeout,2026-07-24
+TFC,Truist Financial Corporation,Financial Services,46.4,1,Rango · Fase B,3,41.82,53.52,19.1,1.41,-6.62,False,2,5,No cumple,Rango detectado,2026-08-07
+TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,137.53,2,Spring/Test · Fase C,1,124.43,168.87,38.0,0.93,-10.65,True,6,7,Vigilar: falta CHoCH,Shakeout,2026-09-18
+TKO,"TKO Group Holdings, Inc.",Communication Services,203.96,3,CHoCH/SOS · Fase D,1,177.77,223.64,28.1,0.9,2.35,True,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-12-04
+TMUS,"T-Mobile US, Inc.",Communication Services,168.72,1,Rango · Fase B,1,142.74,196.34,37.5,1.06,-10.93,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
+TSN,"Tyson Foods, Inc.",Consumer Defensive,62.68,3,CHoCH/SOS · Fase D,1,50.29,67.7,31.6,1.42,3.98,True,5,6,CANDIDATO ✓,CHoCH + SOS,2026-11-20
+TT,Trane Technologies plc,Industrials,433.52,2,Spring/Test · Fase C,1,391.53,504.68,31.4,0.73,-4.27,True,7,7,Vigilar: falta CHoCH,Spring (vol bajo),2026-11-27
+TTWO,"Take-Two Interactive Software, ",Communication Services,229.2,4,LPS · Fase D,1,189.45,264.79,44.6,0.71,0.33,True,2,6,"Técnico sí, fundamental débil",LPS,2026-06-12
+TXN,Texas Instruments Incorporated,Technology,294.63,1,Rango · Fase B,1,244.81,330.71,35.1,0.93,14.9,True,7,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
+TXT,Textron Inc.,Industrials,83.67,1,Rango · Fase B,1,71.87,97.56,35.4,1.3,-7.8,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-23
+UBER,"Uber Technologies, Inc.",Technology,65.34,3,CHoCH/SOS · Fase D,1,67.19,85.61,30.1,0.9,-13.75,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-08-21
+UDR,"UDR, Inc.",Real Estate,37.07,1,Rango · Fase B,3,32.42,41.18,25.4,0.8,0.31,True,5,7,Vigilar: falta CHoCH,Rango detectado,2026-07-31
+UHS,"Universal Health Services, Inc.",Healthcare,175.7,1,Rango · Fase B,1,139.77,190.35,46.3,1.49,-6.39,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-10-16
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,636.45,5,Ruptura · Fase E (Etapa 2),2,443.6,615.0,51.9,1.4,8.61,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-11-06
+UPS,"United Parcel Service, Inc.",Industrials,119.13,3,CHoCH/SOS · Fase D,1,89.25,115.16,32.2,1.19,13.97,True,5,7,CANDIDATO ✓,CHoCH (sin volumen),2026-06-05
+VICI,VICI Properties Inc.,Real Estate,24.43,2,Spring/Test · Fase C,1,22.54,28.48,23.5,0.88,-9.2,False,5,7,Vigilar: falta CHoCH,Spring,2026-10-09
+VLTO,Veralto Corp,Industrials,119.74,5,Ruptura · Fase E (Etapa 2),2,79.8,102.97,48.8,2.35,21.32,True,7,7,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
+VMC,Vulcan Materials Company (Holdi,Basic Materials,290.05,2,Spring/Test · Fase C,1,250.92,328.59,35.2,0.88,-0.03,True,5,7,Vigilar: falta CHoCH,Test,2026-10-16
+VMRK,Vivmark Residential,Real Estate,65.44,1,Rango · Fase B,3,55.63,70.66,20.5,0.79,1.83,False,3,6,No cumple,Rango detectado,2026-08-21
+VRSK,"Verisk Analytics, Inc.",Industrials,196.76,1,Rango · Fase B,1,161.51,225.48,39.6,0.96,0.05,False,5,5,Vigilar: falta CHoCH,Rango detectado,2026-11-13
+VRSN,"VeriSign, Inc.",Technology,326.59,5,Ruptura · Fase E (Etapa 2),2,222.05,305.09,39.0,1.86,17.4,True,5,5,CANDIDATO ✓,Ruptura Etapa 2,2026-11-06
+WFC,Wells Fargo & Company,Financial Services,81.06,4,LPS · Fase D,3,71.94,95.61,17.9,1.94,-5.59,False,4,5,"Técnico sí, fundamental débil",LPS,2026-07-31
+WMT,Walmart Inc.,Consumer Defensive,126.04,3,CHoCH/SOS · Fase D,1,106.53,134.84,30.4,1.3,3.1,False,6,7,CANDIDATO ✓,CHoCH (sin volumen),2026-10-16
+XOM,ExxonMobil Holdings Corporation,Energy,161.37,5,Ruptura · Fase E (Etapa 2),2,133.24,173.0,40.6,1.29,4.99,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-30
+XYZ,"Block, Inc.",Technology,78.12,1,Rango · Fase B,1,65.46,89.39,36.6,1.39,6.83,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-11-27
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,106.09,5,Ruptura · Fase E (Etapa 2),2,78.7,100.68,34.8,1.28,11.63,False,4,7,"Técnico sí, fundamental débil",Ruptura Etapa 2,2026-11-06
