@@ -1,6 +1,6 @@
 ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
-ETR,,Atardecer 🌆,2026-12-07,0,107.33,112.09,Resistencia,2,0.23,111.61,1.03,bajo MA150 ↓
-LIN,,Atardecer 🌆,2026-12-07,0,522.16,530.24,Resistencia,2,0.28,532.9,0.79,sobre MA150 ↑
-LUV,Southwest Airlines Company,Atardecer 🌆,2026-12-07,0,45.46,47.18,Resistencia,3,0.34,47.7,0.76,sobre MA150 ↑
-PWR,,Atardecer 🌆,2026-12-04,1,622.69,686.8,Resistencia (ex-soporte),2,0.43,701.33,0.89,bajo MA150 ↓
-VMC,Vulcan Materials Company (Holdi,Atardecer 🌆,2026-12-07,0,280.97,292.63,Resistencia (ex-soporte),2,0.33,295.2,1.15,sobre MA150 ↓
+ETR,,Atardecer 🌆,2026-12-07,1,106.31,112.09,Resistencia,2,0.23,111.61,1.03,bajo MA150 ↓
+LIN,,Atardecer 🌆,2026-12-07,1,517.4,530.24,Resistencia,2,0.28,532.9,0.79,sobre MA150 ↑
+LUV,Southwest Airlines Company,Atardecer 🌆,2026-12-07,1,44.11,47.18,Resistencia,3,0.34,47.7,0.76,sobre MA150 ↑
+PWR,,Atardecer 🌆,2026-12-04,2,621.05,686.8,Resistencia (ex-soporte),2,0.43,701.33,0.89,bajo MA150 ↓
+VMC,Vulcan Materials Company (Holdi,Atardecer 🌆,2026-12-07,1,278.15,292.63,Resistencia (ex-soporte),2,0.33,295.2,1.15,sobre MA150 ↓

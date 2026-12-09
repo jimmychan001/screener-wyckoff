@@ -1,14 +1,6 @@
 📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
 
-- **ARE** (acumulación, cierre D del 2026-12-07): ❌ cerró BAJO el nivel de invalidación 38.5 (cierre 38.27). Test en curso; SOS sobre el creek 56-57.5
-- **AMD** (reacumulación, cierre W del 2026-12-11): 🔴 cerró BAJO el nivel bajista 430 (cierre 428.69). UA en ~650, BC ~585; esperar fase C
-
-⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
-
-- **LUV** (Southwest Airlines Company): Atardecer 🌆 el 2026-12-07 en resistencia 47.18 (3 toques) · cierre 45.46 · extremo 47.7 · RVOL 0.76 · sobre MA150 ↑
-- **ETR** (): Atardecer 🌆 el 2026-12-07 en resistencia 112.09 (2 toques) · cierre 107.33 · extremo 111.61 · RVOL 1.03 · bajo MA150 ↓
-- **LIN** (): Atardecer 🌆 el 2026-12-07 en resistencia 530.24 (2 toques) · cierre 522.16 · extremo 532.9 · RVOL 0.79 · sobre MA150 ↑
-- **VMC** (Vulcan Materials Company (Holdi): Atardecer 🌆 el 2026-12-07 en resistencia (ex-soporte) 292.63 (2 toques) · cierre 280.97 · extremo 295.2 · RVOL 1.15 · sobre MA150 ↓
+- **AMD** (reacumulación, cierre W del 2026-12-11): 🔴 cerró BAJO el nivel bajista 430 (cierre 418.96). UA en ~650, BC ~585; esperar fase C
 
 Señales nuevas con fundamentales aptos:
 
