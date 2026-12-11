@@ -1,18 +1,15 @@
 📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
 
-- **ARE** (acumulación, cierre D del 2026-12-09): ❌ cerró BAJO el nivel de invalidación 38.5 (cierre 38.14). Test en curso; SOS sobre el creek 56-57.5
+- **MDT** (acumulación, cierre M del 2026-12-31): 🔴 cerró BAJO el nivel bajista 92 (cierre 89.86). BU/LPS esperado 92-96; volumen de oct-26 inflado por canje MiniMed
+- **AMD** (reacumulación, cierre W del 2026-12-11): 🔴 cerró BAJO el nivel bajista 430 (cierre 407.45). UA en ~650, BC ~585; esperar fase C
+- **DOV** (reacumulación, cierre W del 2026-12-11): 🔴 cerró BAJO el nivel bajista 196 (cierre 195.63). Fase C pendiente; Test con volumen bajo sobre ~201
 
 🚀 Intención: ruptura del techo con volumen tras acumulación con secado:
 
-- **CASY** (Caseys General Stores, Inc.): rompió 722.96 el 2026-12-09, cierre 737.91 · rango 574.55–722.96 · puntaje 6/7
-
-⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
-
-- **VMC** (Vulcan Materials Company (Holdi): Amanecer ⭐ el 2026-12-09 en soporte 281.52 (5 toques) · cierre 290.63 · extremo 276.63 · RVOL 1.68 ✅ · sobre MA150 ↓
+- **CASY** (Caseys General Stores, Inc.): rompió 722.96 el 2026-12-09, cierre 741.32 · rango 574.55–722.96 · puntaje 6/7
 
 Señales nuevas con fundamentales aptos:
 
-- **CSCO** (Cisco Systems, Inc.): CHoCH (sin volumen) el 2026-12-11 a 120.57 · fund. 7/7
 - **DG** (Dollar General Corporation): Ruptura sin CHoCH previo el 2026-12-04 a 138.17 · fund. 5/7
 - **DIS** (Walt Disney Company (The)): Ruptura Etapa 2 el 2026-12-04 a 130.03 · fund. 6/7
 - **HON** (Honeywell International Inc.): CHoCH (sin volumen) el 2026-12-04 a 232.74 · fund. 5/7
