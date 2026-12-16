@@ -1,9 +1,10 @@
 🚀 Intención: ruptura del techo con volumen tras acumulación con secado:
 
-- **CASY** (Caseys General Stores, Inc.): rompió 732.17 el 2026-12-09, cierre 754.0 · rango 574.55–732.17 · puntaje 6/7
+- **CASY** (Caseys General Stores, Inc.): rompió 732.17 el 2026-12-09, cierre 757.4 · rango 574.55–732.17 · puntaje 6/7
 
 Señales nuevas con fundamentales aptos:
 
 - **BR** (Broadridge Financial Solutions,): Ruptura sin CHoCH previo el 2026-12-11 a 196.97 · fund. 5/7
+- **CSCO** (Cisco Systems, Inc.): CHoCH (sin volumen) el 2026-12-18 a 119.01 · fund. 7/7
 
 Reporte completo: reports/latest.md

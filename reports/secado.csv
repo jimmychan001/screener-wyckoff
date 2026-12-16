@@ -1,11 +1,10 @@
 ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,dias_rango,fecha_climax,climax_vol_x,caida_previa_pct,vol_pendiente_20s_pct,vol_final_inicial,secado_x,minimo_mas_alto,fecha_ruptura,fund_score,fund_disp,falta
-CASY,"Caseys General Stores, Inc.",Consumer Cyclical,INTENCIÓN ↑,6,754.0,574.55,732.17,27.4,114.0,69,2026-09-09,7.0,35.8,-20.9,0.6,0.95,True,2026-12-09,7,7,secado
-COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,58.55,51.01,65.53,28.5,52.0,68,2026-09-10,8.6,34.7,-17.6,0.74,0.66,True,,5,7,secado
-EIX,Edison International,Utilities,Acumulando,6,63.55,50.27,65.29,29.9,88.0,75,2026-08-31,8.2,35.7,-23.5,0.56,0.88,True,,3,7,secado
-KKR,KKR & Co. Inc.,Financial Services,Acumulando,5,86.32,84.05,103.62,23.3,12.0,44,2026-10-14,2.7,27.7,-6.0,0.97,1.1,True,,4,6,vol. final/inicial · secado
-LUV,Southwest Airlines Company,Industrials,Acumulando,6,41.74,38.5,47.7,23.9,35.0,48,2026-10-08,2.8,24.1,-32.0,0.61,1.28,True,,6,7,secado
-MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,284.8,227.61,288.72,26.8,94.0,59,2026-09-23,3.6,24.3,-13.5,0.81,0.61,True,,4,5,vol. final/inicial · secado
-NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,33.81,31.61,40.64,28.6,24.0,52,2026-10-02,4.7,31.6,-11.5,0.94,0.74,True,,5,7,vol. final/inicial · secado
-NOC,Northrop Grumman Corporation,Industrials,Acumulando,6,571.75,467.99,596.03,27.4,81.0,52,2026-10-02,3.5,30.6,-19.7,0.73,0.65,True,,7,7,secado
-SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando,5,103.26,86.84,112.12,29.1,65.0,48,2026-10-08,4.2,20.5,-11.1,0.82,0.79,True,,4,5,vol. final/inicial · secado
-TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando,6,157.29,142.74,174.36,22.1,46.0,47,2026-10-09,4.1,27.7,-26.5,0.68,0.9,True,,6,7,secado
+CASY,"Caseys General Stores, Inc.",Consumer Cyclical,INTENCIÓN ↑,6,757.4,574.55,732.17,27.4,116.0,68,2026-09-09,7.0,35.8,-22.5,0.58,1.17,True,2026-12-09,7,7,secado
+COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,6,59.77,51.01,65.53,28.5,60.0,67,2026-09-10,8.6,34.7,-17.8,0.74,0.78,True,,5,7,secado
+EIX,Edison International,Utilities,Acumulando,6,62.88,50.27,65.29,29.9,84.0,74,2026-08-31,8.2,35.7,-23.3,0.56,0.92,True,,3,7,secado
+LUV,Southwest Airlines Company,Industrials,Acumulando,6,42.17,38.5,47.7,23.9,40.0,47,2026-10-08,2.8,24.1,-31.7,0.65,1.35,True,,6,7,secado
+MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,287.52,227.61,288.72,26.8,98.0,58,2026-09-23,3.6,24.3,-11.6,0.83,0.66,True,,4,5,vol. final/inicial · secado
+NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,34.52,31.61,40.64,28.6,32.0,51,2026-10-02,4.7,31.6,-11.1,0.94,0.85,True,,5,7,vol. final/inicial · secado
+NOC,Northrop Grumman Corporation,Industrials,Acumulando,6,574.49,467.99,596.03,27.4,83.0,51,2026-10-02,3.5,30.6,-18.9,0.74,0.75,True,,7,7,secado
+SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando,5,104.43,86.84,112.12,29.1,70.0,47,2026-10-08,4.2,20.5,-8.8,0.84,0.86,True,,4,5,vol. final/inicial · secado
+TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando,6,157.69,142.74,174.36,22.1,47.0,46,2026-10-09,4.1,27.7,-27.6,0.7,1.04,True,,6,7,secado
