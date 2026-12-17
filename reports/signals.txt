@@ -1,10 +1,16 @@
-🚀 Intención: ruptura del techo con volumen tras acumulación con secado:
+📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
 
-- **CASY** (Caseys General Stores, Inc.): rompió 732.17 el 2026-12-09, cierre 757.4 · rango 574.55–732.17 · puntaje 6/7
+- **A** (reacumulación, cierre W del 2026-12-18): 🟢 cerró SOBRE el nivel alcista 182 (cierre 183.41). BU/LPS esperado ~160; sobre 182 (BC) = fase E
+- **ARE** (acumulación, cierre D del 2026-12-16): ❌ cerró BAJO el nivel de invalidación 38.5 (cierre 38.45). Test en curso; SOS sobre el creek 56-57.5
+- **^IBEX** (acumulación, cierre D del 2026-12-16): ❌ cerró BAJO el nivel de invalidación 18650 (cierre 18643.80). Objetivo ~20.300; BU debe sostener ~19.580 (sin volumen en Yahoo)
+
+⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
+
+- **GS** (): Amanecer ⭐ el 2026-12-16 en soporte 768.46 (2 toques) · cierre 792.94 · extremo 770.09 · RVOL 1.06 · bajo MA150 ↓
 
 Señales nuevas con fundamentales aptos:
 
 - **BR** (Broadridge Financial Solutions,): Ruptura sin CHoCH previo el 2026-12-11 a 196.97 · fund. 5/7
-- **CSCO** (Cisco Systems, Inc.): CHoCH (sin volumen) el 2026-12-18 a 119.01 · fund. 7/7
+- **CSCO** (Cisco Systems, Inc.): CHoCH (sin volumen) el 2026-12-18 a 120.15 · fund. 7/7
 
 Reporte completo: reports/latest.md

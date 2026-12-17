@@ -1,1 +1,2 @@
-
+ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
+GS,,Amanecer ⭐,2026-12-16,0,792.94,768.46,Soporte,2,0.06,770.09,1.06,bajo MA150 ↓
