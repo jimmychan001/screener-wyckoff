@@ -78,7 +78,7 @@ HON,Honeywell International Inc.,Industrials,215.94,3,CHoCH/SOS · Fase D,1,204.
 HRL,Hormel Foods Corporation,Consumer Defensive,18.2,2,Spring/Test · Fase C,1,19.17,26.03,43.7,0.67,-15.01,False,4,6,No cumple,Test,2026-12-04
 HSIC,"Henry Schein, Inc.",Healthcare,84.08,1,Rango · Fase B,3,68.7,92.18,17.2,1.28,6.88,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-08-28
 HSY,The Hershey Company,Consumer Defensive,167.28,2,Spring/Test · Fase C,1,165.07,219.62,22.0,1.15,-6.33,False,5,7,Vigilar: falta CHoCH,Test,2026-11-06
-HUBB,Hubbell Inc,Industrials,411.92,2,Spring/Test · Fase C,1,434.19,560.1,35.9,0.53,-10.26,True,6,7,Vigilar: falta CHoCH,Test,2026-12-04
+HUBB,Hubbell Inc,Industrials,420.43,2,Spring/Test · Fase C,1,434.19,560.1,35.9,0.52,-8.44,True,6,7,Vigilar: falta CHoCH,Test,2026-12-04
 IBKR,"Interactive Brokers Group, Inc.",Financial Services,76.15,1,Rango · Fase B,1,70.54,98.47,39.6,0.5,-1.86,True,5,6,Vigilar: falta CHoCH,Rango detectado,2026-12-04
 ICE,Intercontinental Exchange Inc.,Financial Services,173.59,5,Ruptura · Fase E (Etapa 2),2,121.03,168.63,52.4,1.76,14.19,True,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-12-04
 IDXX,"IDEXX Laboratories, Inc.",Healthcare,699.07,3,CHoCH/SOS · Fase D,2,523.38,726.41,46.6,1.51,20.63,True,7,7,CANDIDATO ✓,CHoCH + SOS,2026-08-07
@@ -92,7 +92,7 @@ KHC,The Kraft Heinz Company,Consumer Defensive,23.31,4,LPS · Fase D,3,20.57,26.
 KKR,KKR & Co. Inc.,Financial Services,85.97,2,Spring/Test · Fase C,1,84.34,116.33,38.4,0.94,-10.82,False,4,6,No cumple,Shakeout,2026-10-16
 KMB,Kimberly-Clark Corporation,Consumer Defensive,102.38,1,Rango · Fase B,1,92.85,114.09,22.9,1.28,5.13,False,5,7,Vigilar: falta CHoCH,Rango detectado,2026-12-18
 KR,Kroger Company (The),Consumer Defensive,67.35,3,CHoCH/SOS · Fase D,1,53.48,74.18,35.2,2.08,9.12,False,4,6,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-10-16
-LEN,Lennar Corporation,Consumer Cyclical,69.93,1,Rango · Fase B,1,71.78,94.84,38.5,0.6,-20.1,False,4,7,No cumple,Rango detectado,2026-10-30
+LEN,Lennar Corporation,Consumer Cyclical,69.93,1,Rango · Fase B,1,71.78,94.84,38.5,0.6,-20.1,False,3,6,No cumple,Rango detectado,2026-10-30
 LHX,"L3Harris Technologies, Inc.",Industrials,256.42,1,Rango · Fase B,1,231.26,315.53,32.3,0.83,-11.08,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-12-11
 LMT,Lockheed Martin Corporation,Industrials,578.3,1,Rango · Fase B,1,481.3,663.62,35.7,1.32,6.11,True,6,7,Vigilar: falta CHoCH,Rango detectado,2026-09-04
 LOW,"Lowe's Companies, Inc.",Consumer Cyclical,215.51,3,CHoCH/SOS · Fase D,1,177.33,232.68,37.3,0.97,-1.72,False,5,5,CANDIDATO ✓,CHoCH (sin volumen),2026-11-06
