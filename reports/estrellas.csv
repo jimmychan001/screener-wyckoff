@@ -1,2 +1,11 @@
 ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
-GS,,Amanecer ⭐,2026-12-16,0,792.94,768.46,Soporte,2,0.06,770.09,1.06,bajo MA150 ↓
+AMP,,Amanecer ⭐,2026-12-17,0,464.43,448.99,Soporte,7,0.32,445.15,1.09,bajo MA150 ↑
+AMZN,"Amazon.com, Inc.",Amanecer ⭐,2026-12-17,0,259.43,247.09,Soporte,5,0.2,245.56,1.07,sobre MA150 ↓
+APD,,Amanecer ⭐,2026-12-17,0,288.83,278.59,Soporte,2,0.05,278.95,2.03,bajo MA150 ↑
+AXP,American Express Company,Amanecer ⭐,2026-12-17,0,298.12,289.09,Soporte,2,0.44,286.0,1.0,bajo MA150 ↓
+CB,,Amanecer ⭐,2026-12-17,0,352.82,341.8,Soporte,3,0.42,344.38,1.35,sobre MA150 ↑
+CINF,,Amanecer ⭐,2026-12-17,0,175.12,171.44,Soporte,3,0.12,171.01,0.83,sobre MA150 ↑
+GS,,Amanecer ⭐,2026-12-16,1,814.51,768.46,Soporte,2,0.06,770.09,1.06,bajo MA150 ↓
+HON,Honeywell International Inc.,Amanecer ⭐,2026-12-17,0,221.11,213.37,Soporte,7,0.06,212.97,1.27,bajo MA150 ↑
+LNT,,Amanecer ⭐,2026-12-17,0,69.49,68.77,Soporte,4,0.37,68.36,1.25,bajo MA150 ↑
+MSFT,,Amanecer ⭐,2026-12-17,0,439.2,428.39,Soporte,5,0.65,418.67,1.36,bajo MA150 ↑
