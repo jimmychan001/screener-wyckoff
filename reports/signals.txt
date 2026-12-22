@@ -1,21 +1,6 @@
-📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
-
-- **A** (reacumulación, cierre W del 2026-12-18): 🟢 cerró SOBRE el nivel alcista 182 (cierre 185.19). BU/LPS esperado ~160; sobre 182 (BC) = fase E
-
-⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
-
-- **AMP** (): Amanecer ⭐ el 2026-12-17 en soporte 448.99 (7 toques) · cierre 464.43 · extremo 445.15 · RVOL 1.09 · bajo MA150 ↑
-- **HON** (Honeywell International Inc.): Amanecer ⭐ el 2026-12-17 en soporte 213.37 (7 toques) · cierre 221.11 · extremo 212.97 · RVOL 1.27 ✅ · bajo MA150 ↑
-- **AMZN** (Amazon.com, Inc.): Amanecer ⭐ el 2026-12-17 en soporte 247.09 (5 toques) · cierre 259.43 · extremo 245.56 · RVOL 1.07 · sobre MA150 ↓
-- **MSFT** (): Amanecer ⭐ el 2026-12-17 en soporte 428.39 (5 toques) · cierre 439.2 · extremo 418.67 · RVOL 1.36 ✅ · bajo MA150 ↑
-- **LNT** (): Amanecer ⭐ el 2026-12-17 en soporte 68.77 (4 toques) · cierre 69.49 · extremo 68.36 · RVOL 1.25 ✅ · bajo MA150 ↑
-- **CB** (): Amanecer ⭐ el 2026-12-17 en soporte 341.8 (3 toques) · cierre 352.82 · extremo 344.38 · RVOL 1.35 ✅ · sobre MA150 ↑
-- **CINF** (): Amanecer ⭐ el 2026-12-17 en soporte 171.44 (3 toques) · cierre 175.12 · extremo 171.01 · RVOL 0.83 · sobre MA150 ↑
-- **APD** (): Amanecer ⭐ el 2026-12-17 en soporte 278.59 (2 toques) · cierre 288.83 · extremo 278.95 · RVOL 2.03 ✅ · bajo MA150 ↑
-- **AXP** (American Express Company): Amanecer ⭐ el 2026-12-17 en soporte 289.09 (2 toques) · cierre 298.12 · extremo 286.0 · RVOL 1.0 · bajo MA150 ↓
-
 Señales nuevas con fundamentales aptos:
 
-- **CSCO** (Cisco Systems, Inc.): CHoCH (sin volumen) el 2026-12-18 a 125.22 · fund. 7/7
+- **CSCO** (Cisco Systems, Inc.): Ruptura Etapa 2 el 2026-12-18 a 130.97 · fund. 7/7
+- **GE** (GE Aerospace): CHoCH (sin volumen) el 2026-12-25 a 349.22 · fund. 6/7
 
 Reporte completo: reports/latest.md
