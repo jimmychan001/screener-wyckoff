@@ -1,4 +1,4 @@
-# Seguimiento de mis análisis — 2026-12-22
+# Seguimiento de mis análisis — 2026-12-23
 
 Niveles de `seguimiento.csv`. Entre paréntesis: distancia desde el precio actual. Cierre D/W/M = diario, semanal o mensual (la semana y el mes en curso aún no cierran).
 

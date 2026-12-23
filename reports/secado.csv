@@ -2,7 +2,7 @@ ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,di
 BX,Blackstone Inc.,Financial Services,Acumulando,5,115.61,104.5,127.67,22.2,48.0,42,2026-10-22,2.7,29.8,-22.4,0.83,1.59,True,,5,6,vol. final/inicial · secado
 CBRE,CBRE Group Inc,Real Estate,Acumulando,5,135.37,121.44,144.5,19.0,60.0,42,2026-10-22,2.9,22.4,-8.8,0.98,1.05,True,,6,7,vol. final/inicial · secado
 COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,5,57.99,51.01,65.53,28.5,48.0,72,2026-09-10,8.6,34.7,-15.8,0.79,0.75,True,,5,7,vol. final/inicial · secado
-EIX,Edison International,Utilities,Acumulando,6,63.65,50.27,65.29,29.9,89.0,79,2026-08-31,8.2,35.7,-19.7,0.64,0.92,True,,3,7,secado
+EIX,Edison International,Utilities,Acumulando,6,63.65,50.27,65.29,29.9,89.0,79,2026-08-31,8.2,35.7,-19.7,0.64,0.93,True,,3,7,secado
 LUV,Southwest Airlines Company,Industrials,Acumulando,6,42.2,38.33,47.49,23.9,42.0,52,2026-10-08,2.8,24.1,-16.7,0.73,1.04,True,,6,7,secado
 MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,281.54,227.61,288.88,26.9,88.0,63,2026-09-23,3.6,24.3,-14.9,0.77,1.0,True,,4,5,vol. final/inicial · secado
 NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,32.39,31.61,40.64,28.6,9.0,56,2026-10-02,4.7,31.6,-10.5,0.99,1.61,False,,4,6,vol. final/inicial · secado
