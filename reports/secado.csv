@@ -1,13 +1,17 @@
 ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,dias_rango,fecha_climax,climax_vol_x,caida_previa_pct,vol_pendiente_20s_pct,vol_final_inicial,secado_x,minimo_mas_alto,fecha_ruptura,fund_score,fund_disp,falta
-BX,Blackstone Inc.,Financial Services,Acumulando,5,115.61,104.5,127.67,22.2,48.0,42,2026-10-22,2.7,29.8,-22.4,0.83,1.59,True,,5,6,vol. final/inicial · secado
-CBRE,CBRE Group Inc,Real Estate,Acumulando,5,135.37,121.44,144.5,19.0,60.0,42,2026-10-22,2.9,22.4,-8.8,0.98,1.05,True,,6,7,vol. final/inicial · secado
-COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,5,57.99,51.01,65.53,28.5,48.0,72,2026-09-10,8.6,34.7,-15.8,0.79,0.75,True,,5,7,vol. final/inicial · secado
-EIX,Edison International,Utilities,Acumulando,6,63.65,50.27,65.29,29.9,89.0,79,2026-08-31,8.2,35.7,-19.7,0.64,0.93,True,,3,7,secado
-LUV,Southwest Airlines Company,Industrials,Acumulando,6,42.2,38.33,47.49,23.9,42.0,52,2026-10-08,2.8,24.1,-16.7,0.73,1.04,True,,6,7,secado
-MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,281.54,227.61,288.88,26.9,88.0,63,2026-09-23,3.6,24.3,-14.9,0.77,1.0,True,,4,5,vol. final/inicial · secado
-NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,32.39,31.61,40.64,28.6,9.0,56,2026-10-02,4.7,31.6,-10.5,0.99,1.61,False,,4,6,vol. final/inicial · secado
-NOC,Northrop Grumman Corporation,Industrials,Acumulando,6,566.83,467.99,596.03,27.4,77.0,56,2026-10-02,3.5,30.6,-18.5,0.74,1.25,True,,7,7,secado
-SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando,5,103.44,86.84,112.12,29.1,66.0,52,2026-10-08,4.2,20.5,-9.1,0.87,1.27,True,,4,5,vol. final/inicial · secado
-SNA,Snap-On Incorporated,Industrials,Acumulando,5,344.03,326.33,375.13,15.0,36.0,42,2026-10-22,3.8,21.8,-13.4,0.91,1.42,True,,5,7,vol. final/inicial · secado
-TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando,6,168.55,142.74,174.36,22.1,82.0,51,2026-10-09,4.1,27.7,-18.6,0.75,1.18,True,,6,7,secado
-UAL,"United Airlines Holdings, Inc.",Industrials,Acumulando,5,106.51,96.24,122.08,26.8,40.0,43,2026-10-21,2.7,31.9,-20.3,0.82,0.75,True,,5,7,vol. final/inicial · secado
+BSX,Boston Scientific Corporation,Healthcare,Acumulando,5,46.53,39.57,46.97,18.7,94.0,40,2026-10-28,3.7,32.4,-13.5,0.91,1.1,True,,5,7,vol. final/inicial · secado
+BX,Blackstone Inc.,Financial Services,Acumulando,5,113.54,104.5,127.67,22.2,39.0,44,2026-10-22,2.7,29.8,-17.7,0.85,1.5,True,,5,6,vol. final/inicial · secado
+CBRE,CBRE Group Inc,Real Estate,Acumulando,5,137.75,121.44,144.5,19.0,71.0,44,2026-10-22,2.9,22.4,-10.3,0.97,0.93,True,,6,7,vol. final/inicial · secado
+COO,"The Cooper Companies, Inc.",Healthcare,Acumulando,5,59.14,51.01,65.53,28.5,56.0,74,2026-09-10,8.6,34.7,-15.5,0.81,0.75,True,,5,7,vol. final/inicial · secado
+EIX,Edison International,Utilities,Acumulando,6,64.36,50.27,65.29,29.9,94.0,81,2026-08-31,8.2,35.7,-18.4,0.64,0.81,True,,3,7,secado
+HII,"Huntington Ingalls Industries, ",Industrials,Acumulando,6,317.3,254.16,326.21,28.3,88.0,68,2026-09-18,3.1,34.7,-16.7,0.68,0.87,True,,7,7,secado
+HUBB,Hubbell Inc,Industrials,Acumulando,5,432.31,400.13,456.79,14.2,57.0,40,2026-10-27,3.6,23.2,-25.2,0.85,0.81,True,,6,7,vol. final/inicial · secado
+LUV,Southwest Airlines Company,Industrials,Acumulando,6,43.01,38.33,47.49,23.9,51.0,54,2026-10-08,2.8,24.1,-13.6,0.75,0.88,True,,6,7,secado
+MCD,McDonald's Corporation,Consumer Cyclical,Acumulando,5,284.84,227.61,288.88,26.9,93.0,65,2026-09-23,3.6,24.3,-13.5,0.77,0.87,True,,4,5,vol. final/inicial · secado
+NKE,"Nike, Inc.",Consumer Cyclical,Acumulando,5,33.01,31.61,40.64,28.6,16.0,58,2026-10-02,4.7,31.6,-9.1,0.92,1.56,False,,4,6,vol. final/inicial · secado
+NOC,Northrop Grumman Corporation,Industrials,Acumulando,5,578.61,467.99,596.03,27.4,86.0,58,2026-10-02,3.5,30.6,-14.3,0.78,0.99,True,,7,7,vol. final/inicial · secado
+SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando,5,105.4,86.84,112.12,29.1,73.0,54,2026-10-08,4.2,20.5,-5.7,0.9,1.02,True,,4,5,vol. final/inicial · secado
+SNA,Snap-On Incorporated,Industrials,Acumulando,5,349.95,326.33,375.13,15.0,48.0,44,2026-10-22,3.8,21.8,-7.5,0.94,1.23,True,,5,7,vol. final/inicial · secado
+TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando,5,169.48,142.74,174.36,22.1,85.0,53,2026-10-09,4.1,27.7,-18.2,0.75,1.08,True,,6,7,vol. final/inicial · secado
+UAL,"United Airlines Holdings, Inc.",Industrials,Acumulando,5,107.3,96.24,122.08,26.8,43.0,45,2026-10-21,2.7,31.9,-22.4,0.78,0.74,True,,5,7,vol. final/inicial · secado
+XYL,Xylem Inc.,Industrials,Acumulando,5,97.35,87.01,102.86,18.2,65.0,40,2026-10-28,4.6,31.0,-19.6,0.87,1.0,True,,5,7,vol. final/inicial · secado
