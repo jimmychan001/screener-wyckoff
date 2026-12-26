@@ -1,7 +1,6 @@
 Señales nuevas con fundamentales aptos:
 
 - **CPRT** (Copart, Inc.): CHoCH (sin volumen) el 2026-12-25 a 34.14 · fund. 5/7
-- **CSCO** (Cisco Systems, Inc.): Ruptura Etapa 2 el 2026-12-18 a 130.97 · fund. 7/7
 - **GE** (GE Aerospace): CHoCH (sin volumen) el 2026-12-25 a 360.12 · fund. 6/7
 - **INVH** (Invitation Homes Inc.): CHoCH (sin volumen) el 2026-12-25 a 28.29 · fund. 5/7
 - **UDR** (UDR, Inc.): CHoCH (sin volumen) el 2026-12-25 a 38.71 · fund. 5/7

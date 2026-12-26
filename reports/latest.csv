@@ -42,7 +42,7 @@ CTAS,Cintas Corporation,Industrials,228.32,5,Ruptura · Fase E (Etapa 2),2,159.9
 CVX,Chevron Corporation,Energy,209.73,5,Ruptura · Fase E (Etapa 2),2,162.01,215.99,44.8,1.53,6.71,False,7,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
 DAL,"Delta Air Lines, Inc.",Industrials,84.25,1,Rango · Fase B,1,74.14,95.18,28.4,0.77,6.54,False,6,7,Vigilar: falta CHoCH,Rango detectado,2026-12-25
 DD,"DuPont de Nemours, Inc.",Basic Materials,151.87,3,CHoCH/SOS · Fase D,1,122.33,153.05,32.9,1.3,6.28,False,4,6,"Técnico sí, fundamental débil",CHoCH (sin volumen),2026-11-13
-DE,Deere & Company,Industrials,641.24,1,Rango · Fase B,3,512.6,704.2,25.1,1.5,3.51,False,4,7,No cumple,Rango detectado,2026-09-18
+DE,Deere & Company,Industrials,641.24,1,Rango · Fase B,3,512.59,704.2,25.1,1.5,3.51,False,4,7,No cumple,Rango detectado,2026-09-18
 DG,Dollar General Corporation,Consumer Defensive,139.51,5,Ruptura · Fase E (Etapa 2),2,98.57,133.5,28.9,1.01,6.23,False,5,7,CANDIDATO ✓,Ruptura sin CHoCH previo,2026-12-04
 DHI,"D.R. Horton, Inc.",Consumer Cyclical,131.49,2,Spring/Test · Fase C,1,130.52,169.71,28.9,0.47,-12.84,False,5,7,Vigilar: falta CHoCH,Test (vol bajo),2026-12-25
 DHR,Danaher Corporation,Healthcare,239.49,5,Ruptura · Fase E (Etapa 2),2,160.04,219.17,45.3,1.77,13.06,True,6,7,CANDIDATO ✓,Salió del rango ↑ (sin volumen de ruptura),2026-10-23
