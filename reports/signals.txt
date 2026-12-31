@@ -1,12 +1,13 @@
-⭐ Estrellas del amanecer / atardecer en soporte o resistencia:
+📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
 
-- **ESS** (Essex Property Trust, Inc.): Atardecer 🌆 el 2026-12-29 en resistencia 282.46 (2 toques) · cierre 279.66 · extremo 283.24 · RVOL 0.49 · sobre MA150 ↑
+- **DOV** (reacumulación, cierre W del 2027-01-01): 🔴 cerró BAJO el nivel bajista 196 (cierre 193.88). Fase C pendiente; Test con volumen bajo sobre ~201
 
 Señales nuevas con fundamentales aptos:
 
 - **CPRT** (Copart, Inc.): CHoCH (sin volumen) el 2026-12-25 a 34.14 · fund. 5/7
 - **GE** (GE Aerospace): CHoCH (sin volumen) el 2026-12-25 a 359.65 · fund. 6/7
 - **INVH** (Invitation Homes Inc.): CHoCH (sin volumen) el 2026-12-25 a 27.98 · fund. 5/7
+- **LMT** (Lockheed Martin Corporation): CHoCH (sin volumen) el 2027-01-01 a 634.31 · fund. 6/7
 - **UDR** (UDR, Inc.): CHoCH (sin volumen) el 2026-12-25 a 38.71 · fund. 5/7
 
 Reporte completo: reports/latest.md

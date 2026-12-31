@@ -1,3 +1,3 @@
 ticker,empresa,patron,fecha,dias,precio,nivel,tipo_nivel,toques,dist_atr,extremo_stop,rvol_vela3,tendencia
-ECHO,,Atardecer 🌆,2026-12-28,1,101.77,104.73,Resistencia,7,0.25,103.83,0.48,sobre MA150 ↓
-ESS,"Essex Property Trust, Inc.",Atardecer 🌆,2026-12-29,0,279.66,282.46,Resistencia,2,0.17,283.24,0.49,sobre MA150 ↑
+ECHO,,Atardecer 🌆,2026-12-28,2,99.52,104.73,Resistencia,7,0.25,103.83,0.48,sobre MA150 ↓
+ESS,"Essex Property Trust, Inc.",Atardecer 🌆,2026-12-29,1,275.63,282.46,Resistencia,2,0.17,283.24,0.49,sobre MA150 ↑
