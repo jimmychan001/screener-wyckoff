@@ -1,25 +1,25 @@
 ticker,empresa,sector,estado,puntaje,precio,piso,techo,ancho_pct,posicion_pct,dias_rango,fecha_climax,climax_vol_x,caida_previa_pct,vol_pendiente_20s_pct,vol_final_inicial,secado_x,minimo_mas_alto,fecha_ruptura,fund_score,fund_disp,falta
-BAX,Baxter International Inc.,Healthcare,Acumulando,5,25.8,22.49,27.58,22.6,65.0,43,2026-10-29,2.6,25.0,-15.0,0.92,0.64,True,,2,6,vol. final/inicial · secado
-BSX,Boston Scientific Corporation,Healthcare,Acumulando · secado,5,45.33,39.57,46.97,18.7,78.0,44,2026-10-28,3.7,32.4,-2.5,0.97,0.49,True,,5,7,vol. pendiente ↓ · vol. final/inicial
-BX,Blackstone Inc.,Financial Services,Acumulando · secado,5,113.42,104.5,127.67,22.2,38.0,48,2026-10-22,2.7,29.8,-4.2,0.93,0.6,True,,5,6,vol. pendiente ↓ · vol. final/inicial
-CBRE,CBRE Group Inc,Real Estate,Acumulando · secado,6,137.3,121.44,144.5,19.0,69.0,48,2026-10-22,2.9,22.4,-10.6,0.99,0.45,True,,6,7,vol. final/inicial
-COO,"The Cooper Companies, Inc.",Healthcare,Acumulando · secado,6,58.32,51.01,65.53,28.5,50.0,78,2026-09-10,8.6,34.7,-14.5,0.83,0.51,True,,5,7,vol. final/inicial
-EIX,Edison International,Utilities,Acumulando · secado,7,64.27,50.27,65.29,29.9,93.0,85,2026-08-31,8.2,35.7,-16.8,0.66,0.4,True,,3,7,todas
-HII,"Huntington Ingalls Industries, ",Industrials,Acumulando · secado,7,323.12,254.16,326.21,28.3,96.0,72,2026-09-18,3.1,34.7,-14.3,0.72,0.5,True,,7,7,todas
-HUBB,Hubbell Inc,Industrials,Acumulando · secado,6,440.29,400.13,456.79,14.2,71.0,45,2026-10-27,3.6,23.2,-22.7,0.82,0.37,True,,6,7,vol. final/inicial
-KKR,KKR & Co. Inc.,Financial Services,Acumulando · secado,5,91.36,84.05,103.62,23.3,37.0,54,2026-10-14,2.7,27.7,10.8,1.12,0.43,False,,4,6,vol. pendiente ↓ · vol. final/inicial
-LII,"Lennox International, Inc.",Industrials,Acumulando · secado,5,343.95,322.0,380.0,18.0,38.0,44,2026-10-28,4.6,45.0,11.8,1.18,0.47,True,,5,7,vol. pendiente ↓ · vol. final/inicial
-LUV,Southwest Airlines Company,Industrials,Acumulando,5,43.76,38.33,47.49,23.9,59.0,58,2026-10-08,2.8,24.1,-12.0,0.77,0.61,True,,6,7,vol. final/inicial · secado
-MCD,McDonald's Corporation,Consumer Cyclical,Acumulando · secado,6,288.72,227.61,288.88,26.9,100.0,69,2026-09-23,3.6,24.3,-11.6,0.77,0.37,True,,4,5,vol. final/inicial
-NKE,"Nike, Inc.",Consumer Cyclical,Acumulando · secado,5,32.47,31.33,40.64,29.7,12.0,62,2026-10-02,4.7,31.6,0.8,1.03,0.6,False,,4,6,vol. pendiente ↓ · vol. final/inicial
-NOC,Northrop Grumman Corporation,Industrials,Acumulando · secado,6,587.76,467.99,596.03,27.4,94.0,62,2026-10-02,3.5,30.6,-9.6,0.81,0.44,True,,7,7,vol. final/inicial
-ODFL,"Old Dominion Freight Line, Inc.",Industrials,Acumulando · secado,5,170.94,160.07,188.14,17.5,39.0,44,2026-10-28,2.8,34.2,21.0,1.4,0.36,False,,7,7,vol. pendiente ↓ · vol. final/inicial
-SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando · secado,5,107.37,86.84,112.12,29.1,81.0,58,2026-10-08,4.2,20.5,-2.6,0.9,0.43,True,,4,5,vol. pendiente ↓ · vol. final/inicial
-SNA,Snap-On Incorporated,Industrials,Acumulando · secado,5,348.15,326.33,375.13,15.0,45.0,48,2026-10-22,3.8,21.8,3.2,0.91,0.45,True,,5,7,vol. pendiente ↓ · vol. final/inicial
-TEL,TE Connectivity plc,Technology,Acumulando · secado,5,216.72,188.83,229.15,21.4,69.0,113,2026-07-22,3.4,24.4,-2.0,0.93,0.5,True,,7,7,vol. pendiente ↓ · vol. final/inicial
-TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,Acumulando · secado,5,139.91,125.63,148.05,17.8,64.0,72,2026-09-18,2.6,27.5,2.7,0.97,0.43,True,,6,7,vol. pendiente ↓ · vol. final/inicial
-TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando · secado,6,168.08,142.74,174.36,22.1,80.0,57,2026-10-09,4.1,27.7,-13.1,0.8,0.38,True,,6,7,vol. final/inicial
-UAL,"United Airlines Holdings, Inc.",Industrials,Acumulando · secado,7,109.94,96.24,122.08,26.8,53.0,49,2026-10-21,2.7,31.9,-22.4,0.73,0.53,True,,5,7,todas
-WY,Weyerhaeuser Company,Real Estate,Acumulando · secado,5,18.78,18.26,22.03,20.6,14.0,58,2026-10-08,3.0,29.1,11.5,1.38,0.56,True,,5,7,vol. pendiente ↓ · vol. final/inicial
-XYL,Xylem Inc.,Industrials,Acumulando · secado,6,96.18,87.01,102.86,18.2,58.0,44,2026-10-28,4.6,31.0,-11.8,0.88,0.45,True,,5,7,vol. final/inicial
-ZBRA,Zebra Technologies Corporation,Technology,Acumulando,6,325.77,297.69,340.35,14.3,66.0,40,2026-11-03,3.8,20.8,-36.0,0.74,0.43,False,,7,7,soporte / mínimo más alto
+BAX,Baxter International Inc.,Healthcare,Acumulando · secado,6,25.48,22.49,27.58,22.6,59.0,44,2026-10-29,2.6,25.0,-13.6,0.91,0.55,True,,2,6,vol. final/inicial
+BSX,Boston Scientific Corporation,Healthcare,Acumulando · secado,6,45.9,39.57,46.97,18.7,86.0,45,2026-10-28,3.7,32.4,-7.0,0.94,0.49,True,,5,7,vol. final/inicial
+BX,Blackstone Inc.,Financial Services,Acumulando · secado,6,111.44,104.5,127.67,22.2,30.0,49,2026-10-22,2.7,29.8,-5.5,0.93,0.59,True,,5,6,vol. final/inicial
+CBRE,CBRE Group Inc,Real Estate,Acumulando · secado,6,135.7,121.44,144.5,19.0,62.0,49,2026-10-22,2.9,22.4,-13.8,0.97,0.45,True,,6,7,vol. final/inicial
+COO,"The Cooper Companies, Inc.",Healthcare,Acumulando · secado,6,58.12,51.01,65.53,28.5,49.0,79,2026-09-10,8.6,34.7,-14.4,0.84,0.5,True,,5,7,vol. final/inicial
+CVS,CVS Health Corporation,Healthcare,Acumulando · secado,6,79.63,75.28,90.71,20.5,28.0,40,2026-11-04,4.2,29.2,-11.2,0.95,0.46,False,,6,6,vol. final/inicial
+EIX,Edison International,Utilities,Acumulando · secado,7,64.0,50.27,65.29,29.9,91.0,86,2026-08-31,8.2,35.7,-17.3,0.66,0.4,True,,3,7,todas
+HII,"Huntington Ingalls Industries, ",Industrials,Acumulando · secado,7,319.66,254.16,326.21,28.3,91.0,73,2026-09-18,3.1,34.7,-15.4,0.71,0.49,True,,7,7,todas
+HUBB,Hubbell Inc,Industrials,Acumulando · secado,6,428.6,400.13,456.79,14.2,50.0,46,2026-10-27,3.6,23.2,-24.1,0.81,0.41,True,,6,7,vol. final/inicial
+KKR,KKR & Co. Inc.,Financial Services,Acumulando · secado,5,90.0,84.05,103.62,23.3,30.0,55,2026-10-14,2.7,27.7,5.3,1.09,0.47,False,,4,6,vol. pendiente ↓ · vol. final/inicial
+LII,"Lennox International, Inc.",Industrials,Acumulando · secado,5,332.64,320.73,378.5,18.0,21.0,45,2026-10-28,4.6,45.0,5.8,1.17,0.51,True,,5,7,vol. pendiente ↓ · vol. final/inicial
+LUV,Southwest Airlines Company,Industrials,Acumulando,5,42.09,38.33,47.49,23.9,41.0,59,2026-10-08,2.8,24.1,-12.8,0.76,0.66,True,,6,7,vol. final/inicial · secado
+MCD,McDonald's Corporation,Consumer Cyclical,Acumulando · secado,7,288.55,227.61,288.88,26.9,99.0,70,2026-09-23,3.6,24.3,-13.0,0.75,0.35,True,,4,5,todas
+NOC,Northrop Grumman Corporation,Industrials,Acumulando · secado,6,586.22,467.99,596.03,27.4,92.0,63,2026-10-02,3.5,30.6,-11.7,0.79,0.44,True,,7,7,vol. final/inicial
+ODFL,"Old Dominion Freight Line, Inc.",Industrials,Acumulando · secado,5,168.6,160.07,188.14,17.5,30.0,45,2026-10-28,2.8,34.2,11.6,1.38,0.38,False,,7,7,vol. pendiente ↓ · vol. final/inicial
+SBUX,Starbucks Corporation,Consumer Cyclical,Acumulando · secado,6,105.71,86.84,112.12,29.1,75.0,59,2026-10-08,4.2,20.5,-5.9,0.87,0.47,True,,4,5,vol. final/inicial
+SNA,Snap-On Incorporated,Industrials,Acumulando · secado,5,343.63,326.33,375.13,15.0,35.0,49,2026-10-22,3.8,21.8,-2.5,0.9,0.48,True,,5,7,vol. pendiente ↓ · vol. final/inicial
+TEL,TE Connectivity plc,Technology,Acumulando · secado,5,211.1,188.83,229.15,21.4,55.0,114,2026-07-22,3.4,24.4,-2.1,0.93,0.43,True,,7,7,vol. pendiente ↓ · vol. final/inicial
+TJX,"TJX Companies, Inc. (The)",Consumer Cyclical,Acumulando · secado,5,138.42,125.63,148.05,17.8,57.0,73,2026-09-18,2.6,27.5,0.7,0.95,0.42,True,,6,7,vol. pendiente ↓ · vol. final/inicial
+TMUS,"T-Mobile US, Inc.",Communication Services,Acumulando · secado,6,168.82,142.74,174.36,22.1,82.0,58,2026-10-09,4.1,27.7,-15.6,0.78,0.36,True,,6,7,vol. final/inicial
+UAL,"United Airlines Holdings, Inc.",Industrials,Acumulando · secado,7,105.31,96.24,122.08,26.8,35.0,50,2026-10-21,2.7,31.9,-23.3,0.72,0.57,True,,5,7,todas
+WY,Weyerhaeuser Company,Real Estate,Acumulando · secado,5,18.63,18.26,22.03,20.6,10.0,59,2026-10-08,3.0,29.1,9.3,1.38,0.57,True,,5,7,vol. pendiente ↓ · vol. final/inicial
+XYL,Xylem Inc.,Industrials,Acumulando · secado,6,95.29,87.01,102.86,18.2,52.0,45,2026-10-28,4.6,31.0,-14.7,0.86,0.41,True,,5,7,vol. final/inicial
+ZBRA,Zebra Technologies Corporation,Technology,Acumulando,6,323.3,297.69,340.35,14.3,60.0,41,2026-11-03,3.8,20.8,-38.4,0.71,0.41,False,,7,7,soporte / mínimo más alto

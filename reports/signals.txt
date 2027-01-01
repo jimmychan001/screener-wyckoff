@@ -1,13 +1,15 @@
 📌 Cruces de niveles en mi seguimiento (seguimiento.csv):
 
-- **DOV** (reacumulación, cierre W del 2027-01-01): 🔴 cerró BAJO el nivel bajista 196 (cierre 193.88). Fase C pendiente; Test con volumen bajo sobre ~201
+- **AEP** (distribución, cierre D del 2026-12-31): 🔴 cerró BAJO el nivel bajista 123.8 (cierre 123.77). LPSY en ~132; sobre 132 y 135 = distribución fallida
+- **ARE** (acumulación, cierre D del 2026-12-31): ❌ cerró BAJO el nivel de invalidación 38.5 (cierre 37.94). Test en curso; SOS sobre el creek 56-57.5
+- **DOV** (reacumulación, cierre W del 2027-01-01): 🔴 cerró BAJO el nivel bajista 196 (cierre 191.29). Fase C pendiente; Test con volumen bajo sobre ~201
 
 Señales nuevas con fundamentales aptos:
 
 - **CPRT** (Copart, Inc.): CHoCH (sin volumen) el 2026-12-25 a 34.14 · fund. 5/7
 - **GE** (GE Aerospace): CHoCH (sin volumen) el 2026-12-25 a 359.65 · fund. 6/7
 - **INVH** (Invitation Homes Inc.): CHoCH (sin volumen) el 2026-12-25 a 27.98 · fund. 5/7
-- **LMT** (Lockheed Martin Corporation): CHoCH (sin volumen) el 2027-01-01 a 634.31 · fund. 6/7
+- **LMT** (Lockheed Martin Corporation): CHoCH (sin volumen) el 2027-01-01 a 628.87 · fund. 6/7
 - **UDR** (UDR, Inc.): CHoCH (sin volumen) el 2026-12-25 a 38.71 · fund. 5/7
 
 Reporte completo: reports/latest.md
