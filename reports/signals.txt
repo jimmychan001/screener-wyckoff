@@ -6,10 +6,6 @@
 
 Señales nuevas con fundamentales aptos:
 
-- **CPRT** (Copart, Inc.): CHoCH (sin volumen) el 2026-12-25 a 34.14 · fund. 5/7
-- **GE** (GE Aerospace): CHoCH (sin volumen) el 2026-12-25 a 359.65 · fund. 6/7
-- **INVH** (Invitation Homes Inc.): CHoCH (sin volumen) el 2026-12-25 a 27.98 · fund. 5/7
 - **LMT** (Lockheed Martin Corporation): CHoCH (sin volumen) el 2027-01-01 a 628.87 · fund. 6/7
-- **UDR** (UDR, Inc.): CHoCH (sin volumen) el 2026-12-25 a 38.71 · fund. 5/7
 
 Reporte completo: reports/latest.md
